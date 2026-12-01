@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "30/11/2026 16:43",
+  "atualizado_em": "01/12/2026 23:39",
   "fonte": "fnet (B3) — Assembleia (AGE)",
   "janela_dias": 90,
-  "total": 859,
-  "curados": 76,
-  "nao_curados": 783,
+  "total": 875,
+  "curados": 78,
+  "nao_curados": 797,
   "assembleias": [
     {
       "ticker": null,
@@ -137,6 +137,32 @@
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1393412"
     },
     {
+      "ticker": "BROF11",
+      "nome_fundo": "Brpr Corporate Offices FII",
+      "nome_pregao": "FII BROF",
+      "setor": "Escritórios",
+      "tipo": "AGE",
+      "data_assembleia": "2026-12-22T10:00:00",
+      "data_publicacao": "2026-11-30T19:01:00",
+      "classificacao": "convocacao",
+      "fnet_id": 1397667,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1397667"
+    },
+    {
+      "ticker": "BROF11",
+      "nome_fundo": "Brpr Corporate Offices FII",
+      "nome_pregao": "FII BROF",
+      "setor": "Escritórios",
+      "tipo": "AGE",
+      "data_assembleia": "2026-12-22T10:00:00",
+      "data_publicacao": "2026-11-30T19:00:00",
+      "classificacao": "convocacao",
+      "fnet_id": 1397665,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1397665"
+    },
+    {
       "ticker": null,
       "nome_fundo": "ZAGROS RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
       "nome_pregao": "FII GGR ZAG",
@@ -161,6 +187,19 @@
       "fnet_id": 1391179,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1391179"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "ZAGROS MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "FII ZAGH",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-12-15T18:00:00",
+      "data_publicacao": "2026-11-30T19:25:00",
+      "classificacao": "convocacao",
+      "fnet_id": 1397737,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1397737"
     },
     {
       "ticker": "MCRE11",
@@ -255,6 +294,19 @@
     },
     {
       "ticker": null,
+      "nome_fundo": "FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS RIZA AGRO - FIAGRO - IMOBILIÁRIO",
+      "nome_pregao": "FIAGRO RIZA",
+      "setor": "FI-Agro (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-12-11T23:59:00",
+      "data_publicacao": "2026-11-30T19:08:00",
+      "classificacao": "convocacao",
+      "fnet_id": 1397693,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1397693"
+    },
+    {
+      "ticker": null,
       "nome_fundo": "HEDGE RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
       "nome_pregao": "FII HEDGEREC",
       "setor": "FII (não-curado)",
@@ -307,6 +359,19 @@
     },
     {
       "ticker": null,
+      "nome_fundo": "IC LOTEAMENTOS E RECEBÍVEIS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-12-11T10:00:00",
+      "data_publicacao": "2026-12-01T18:47:00",
+      "classificacao": "convocacao",
+      "fnet_id": 1399062,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399062"
+    },
+    {
+      "ticker": null,
       "nome_fundo": "ALIANZA CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
       "nome_pregao": "FII ALIANZAC",
       "setor": "FII (não-curado)",
@@ -356,6 +421,19 @@
       "fnet_id": 1391066,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1391066"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "AROEIRA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "FII EIRA",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-12-10T16:00:00",
+      "data_publicacao": "2026-12-01T11:46:00",
+      "classificacao": "convocacao",
+      "fnet_id": 1398427,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398427"
     },
     {
       "ticker": null,
@@ -619,6 +697,45 @@
     },
     {
       "ticker": null,
+      "nome_fundo": "CYRELA HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII DE RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-12-01T10:00:00",
+      "data_publicacao": "2026-12-01T19:43:00",
+      "classificacao": "ata",
+      "fnet_id": 1399146,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399146"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "ARPEGGIO RENDA+ CDI FUNDO  DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE  LIMITADA",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-12-01T10:00:00",
+      "data_publicacao": "2026-12-01T19:10:00",
+      "classificacao": "ata",
+      "fnet_id": 1399081,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399081"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO SUCCESPAR VAREJO RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "FII S VAREJO",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-12-01T10:00:00",
+      "data_publicacao": "2026-12-01T18:14:00",
+      "classificacao": "ata",
+      "fnet_id": 1398934,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398934"
+    },
+    {
+      "ticker": null,
       "nome_fundo": "FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS RIZA AGRO - FIAGRO - IMOBILIÁRIO",
       "nome_pregao": "FIAGRO RIZA",
       "setor": "FI-Agro (não-curado)",
@@ -629,6 +746,71 @@
       "fnet_id": 1386492,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1386492"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "FOF JHSF PRIVATE -FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-30T10:00:00",
+      "data_publicacao": "2026-12-01T18:23:00",
+      "classificacao": "ata",
+      "fnet_id": 1398956,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398956"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "ATIVA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-30T10:00:00",
+      "data_publicacao": "2026-12-01T09:19:00",
+      "classificacao": "ata",
+      "fnet_id": 1398273,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398273"
+    },
+    {
+      "ticker": "GZIT11",
+      "nome_fundo": "Gazit Malls FII",
+      "nome_pregao": "FII GAZIT",
+      "setor": "Shoppings",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-30T10:00:00",
+      "data_publicacao": "2026-11-30T18:14:00",
+      "classificacao": "ata",
+      "fnet_id": 1397521,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1397521"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "VINCI FULWOOD DESENVOLVIMENTO LOGÍSTICO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-30T10:00:00",
+      "data_publicacao": "2026-11-30T18:12:00",
+      "classificacao": "ata",
+      "fnet_id": 1397508,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1397508"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "GRPLRG FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-30T10:00:00",
+      "data_publicacao": "2026-11-30T15:03:00",
+      "classificacao": "ata",
+      "fnet_id": 1396551,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1396551"
     },
     {
       "ticker": "MCRE11",
@@ -694,6 +876,19 @@
       "fnet_id": 1361981,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1361981"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "RUIZ FIAGRO - RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-30T09:00:00",
+      "data_publicacao": "2026-11-30T21:06:00",
+      "classificacao": "ata",
+      "fnet_id": 1398028,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398028"
     },
     {
       "ticker": null,
@@ -775,6 +970,19 @@
     },
     {
       "ticker": null,
+      "nome_fundo": "NATURAL ONE FIAGRO DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-27T10:00:00",
+      "data_publicacao": "2026-12-01T12:23:00",
+      "classificacao": "ata",
+      "fnet_id": 1398455,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398455"
+    },
+    {
+      "ticker": null,
       "nome_fundo": "RENGEL 26 FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE  LIMITADA",
       "nome_pregao": "",
       "setor": "FII (não-curado)",
@@ -837,6 +1045,19 @@
       "fnet_id": 1393678,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1393678"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "RJDI GROWTH FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-26T15:00:00",
+      "data_publicacao": "2026-11-30T19:28:00",
+      "classificacao": "ata",
+      "fnet_id": 1397748,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1397748"
     },
     {
       "ticker": null,
@@ -1053,6 +1274,19 @@
       "setor": "FI-Agro (não-curado)",
       "tipo": "AGE",
       "data_assembleia": "2026-11-25T15:00:00",
+      "data_publicacao": "2026-11-30T14:17:00",
+      "classificacao": "ata",
+      "fnet_id": 1396499,
+      "fnet_versao": 2,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1396499"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "CLASSE ÚNICA DO RIZA NERO FIAGRO - RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "FIAGRO RZNE",
+      "setor": "FI-Agro (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-25T15:00:00",
       "data_publicacao": "2026-11-27T18:58:00",
       "classificacao": "ata",
       "fnet_id": 1394982,
@@ -1123,6 +1357,32 @@
       "fnet_id": 1373762,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1373762"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "KOMBI AZUL II FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-25T10:00:00",
+      "data_publicacao": "2026-12-01T12:48:00",
+      "classificacao": "ata",
+      "fnet_id": 1398550,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398550"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "JAFFA NOV FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-25T10:00:00",
+      "data_publicacao": "2026-12-01T12:40:00",
+      "classificacao": "ata",
+      "fnet_id": 1398543,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398543"
     },
     {
       "ticker": null,
@@ -1383,6 +1643,19 @@
       "fnet_id": 1390588,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1390588"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO DCT - RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-23T15:00:00",
+      "data_publicacao": "2026-11-30T18:19:00",
+      "classificacao": "ata",
+      "fnet_id": 1397540,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1397540"
     },
     {
       "ticker": null,
@@ -1867,6 +2140,19 @@
     },
     {
       "ticker": null,
+      "nome_fundo": "DIAMANTE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "FII DIAMANTE",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-16T10:00:00",
+      "data_publicacao": "2026-12-01T19:11:00",
+      "classificacao": "ata",
+      "fnet_id": 1399082,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399082"
+    },
+    {
+      "ticker": null,
       "nome_fundo": "FII DE DESENVOLVIMENTO DE ESCRITÓRIOS BOUTIQUE RESPONSABILIDADE LIMITADA",
       "nome_pregao": "FII EGDB",
       "setor": "FII (não-curado)",
@@ -1903,6 +2189,19 @@
       "fnet_id": 1386511,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1386511"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "ZAGROS MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+      "nome_pregao": "FII ZAGH",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-15T18:00:00",
+      "data_publicacao": "2026-11-30T19:24:00",
+      "classificacao": "ata",
+      "fnet_id": 1397735,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1397735"
     },
     {
       "ticker": null,
@@ -2423,6 +2722,32 @@
       "fnet_id": 1377316,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1377316"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "FATOR TARKEN FIAGRO",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-11T11:00:00",
+      "data_publicacao": "2026-12-01T17:30:00",
+      "classificacao": "ata",
+      "fnet_id": 1398862,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398862"
+    },
+    {
+      "ticker": null,
+      "nome_fundo": "AGRICONNECTION FIAGRO",
+      "nome_pregao": "",
+      "setor": "FII (não-curado)",
+      "tipo": "AGE",
+      "data_assembleia": "2026-11-11T11:00:00",
+      "data_publicacao": "2026-12-01T17:23:00",
+      "classificacao": "ata",
+      "fnet_id": 1398844,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398844"
     },
     {
       "ticker": null,
@@ -10239,19 +10564,6 @@
     },
     {
       "ticker": null,
-      "nome_fundo": "JMF FUNDO DE INVESTIMENTO EM PARTICIPAÇÕES EM CADEIAS PRODUTIVAS AGROINDUSTRIAIS",
-      "nome_pregao": "",
-      "setor": "FII (não-curado)",
-      "tipo": "AGE",
-      "data_assembleia": "2026-09-09T14:00:00",
-      "data_publicacao": "2026-09-01T11:36:00",
-      "classificacao": "convocacao",
-      "fnet_id": 1306691,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1306691"
-    },
-    {
-      "ticker": null,
       "nome_fundo": "RIZA PACTUS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
       "nome_pregao": "",
       "setor": "FII (não-curado)",
@@ -10720,19 +11032,6 @@
     },
     {
       "ticker": null,
-      "nome_fundo": "PERMUTA LOTE 5 CAMPINAS FUNDO DE INVESTIMENTO IMOBILIÁRIO  RESPONSABILIDADE LIMITADA",
-      "nome_pregao": "",
-      "setor": "FII (não-curado)",
-      "tipo": "AGE",
-      "data_assembleia": "2026-09-01T11:00:00",
-      "data_publicacao": "2026-09-01T20:27:00",
-      "classificacao": "ata",
-      "fnet_id": 1307537,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1307537"
-    },
-    {
-      "ticker": null,
       "nome_fundo": "GOLDEN FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
       "nome_pregao": "",
       "setor": "FII (não-curado)",
@@ -10743,32 +11042,6 @@
       "fnet_id": 1308388,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1308388"
-    },
-    {
-      "ticker": "ALZR11",
-      "nome_fundo": "Alianza Trust Renda Imobiliária FII",
-      "nome_pregao": "FII ALIANZA",
-      "setor": "Tijolo Multissetorial",
-      "tipo": "AGE",
-      "data_assembleia": "2026-09-01T10:00:00",
-      "data_publicacao": "2026-09-01T18:46:00",
-      "classificacao": "ata",
-      "fnet_id": 1307367,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1307367"
-    },
-    {
-      "ticker": null,
-      "nome_fundo": "RIZA CORPORATIVO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-      "nome_pregao": "",
-      "setor": "FII (não-curado)",
-      "tipo": "AGE",
-      "data_assembleia": "2026-09-01T10:00:00",
-      "data_publicacao": "2026-09-01T18:22:00",
-      "classificacao": "ata",
-      "fnet_id": 1307344,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1307344"
     },
     {
       "ticker": null,
@@ -10811,45 +11084,6 @@
     },
     {
       "ticker": null,
-      "nome_fundo": "UBYFOL AGRO III FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO  AGRONEGÓCIO - RESP LIMITADA",
-      "nome_pregao": "",
-      "setor": "FII (não-curado)",
-      "tipo": "AGE",
-      "data_assembleia": "2026-09-01T10:00:00",
-      "data_publicacao": "2026-09-01T11:52:00",
-      "classificacao": "ata",
-      "fnet_id": 1306722,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1306722"
-    },
-    {
-      "ticker": null,
-      "nome_fundo": "BIOTIC  FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-      "nome_pregao": "",
-      "setor": "FII (não-curado)",
-      "tipo": "AGE",
-      "data_assembleia": "2026-08-31T16:30:00",
-      "data_publicacao": "2026-09-01T18:33:00",
-      "classificacao": "ata",
-      "fnet_id": 1307353,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1307353"
-    },
-    {
-      "ticker": null,
-      "nome_fundo": "BIOTIC  FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-      "nome_pregao": "",
-      "setor": "FII (não-curado)",
-      "tipo": "AGE",
-      "data_assembleia": "2026-08-31T16:00:00",
-      "data_publicacao": "2026-09-01T14:58:00",
-      "classificacao": "ata",
-      "fnet_id": 1306945,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1306945"
-    },
-    {
-      "ticker": null,
       "nome_fundo": "COTA REAL 7 FUNDO DE INVESTIMENTO IMOBILIÁRIO  RESPONSABILIDADE LIMITADA",
       "nome_pregao": "",
       "setor": "FII (não-curado)",
@@ -10889,19 +11123,6 @@
     },
     {
       "ticker": null,
-      "nome_fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO NORTHWEST INVESTIMENTOS IMOBILIÁRIOS EM SAÚDE FUND I - FII",
-      "nome_pregao": "",
-      "setor": "FII (não-curado)",
-      "tipo": "AGE",
-      "data_assembleia": "2026-08-28T09:30:00",
-      "data_publicacao": "2026-09-01T07:41:00",
-      "classificacao": "ata",
-      "fnet_id": 1306441,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1306441"
-    },
-    {
-      "ticker": null,
       "nome_fundo": "DARP JIVE FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
       "nome_pregao": "",
       "setor": "FII (não-curado)",
@@ -10925,19 +11146,6 @@
       "fnet_id": 1308343,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1308343"
-    },
-    {
-      "ticker": null,
-      "nome_fundo": "MULTITÉCNICA FIAGRO RESPONSABILIDADE LIMITADA",
-      "nome_pregao": "",
-      "setor": "FII (não-curado)",
-      "tipo": "AGE",
-      "data_assembleia": "2026-08-27T10:00:00",
-      "data_publicacao": "2026-09-01T23:10:00",
-      "classificacao": "ata",
-      "fnet_id": 1307579,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1307579"
     },
     {
       "ticker": null,
