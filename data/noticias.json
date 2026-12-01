@@ -1,7 +1,58 @@
 {
-  "atualizado_em": "01/12/2026 03:39",
+  "atualizado_em": "01/12/2026 18:27",
   "janela_dias": 30,
   "dividendos": [
+    {
+      "ticker": "VCJR11",
+      "nome_fundo": "Vectis Juros Real FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T14:48:00",
+      "data_com": "2026-12-01",
+      "data_pagamento": "2026-12-10",
+      "valor": 2.43167674,
+      "valor_anterior": 2.4311,
+      "variacao_pct": 0.0002372341738308137,
+      "periodo_referencia": "Novembro",
+      "isento_ir": false,
+      "tipo_provento": "Amortização",
+      "fnet_id": 1398643,
+      "fnet_versao": 5,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398643"
+    },
+    {
+      "ticker": "RPRI11",
+      "nome_fundo": "Rbr Premium Recebíveis Imobiliários FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T14:37:00",
+      "data_com": "2026-12-01",
+      "data_pagamento": "2026-12-10",
+      "valor": 4.0990535,
+      "valor_anterior": 4.0990535,
+      "variacao_pct": 0.0,
+      "periodo_referencia": "Novembro",
+      "isento_ir": false,
+      "tipo_provento": "Amortização",
+      "fnet_id": 1398635,
+      "fnet_versao": 3,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398635"
+    },
+    {
+      "ticker": "VCJR11",
+      "nome_fundo": "Vectis Juros Real FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T14:37:00",
+      "data_com": "2026-12-01",
+      "data_pagamento": "2026-12-10",
+      "valor": 2.43167674,
+      "valor_anterior": 2.43167674,
+      "variacao_pct": 0.0,
+      "periodo_referencia": "Novembro",
+      "isento_ir": false,
+      "tipo_provento": "Rendimento",
+      "fnet_id": 1398634,
+      "fnet_versao": 4,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398634"
+    },
     {
       "ticker": "RBRR11",
       "nome_fundo": "FII RBR Rendimento High Grade",
@@ -10,8 +61,8 @@
       "data_com": "2026-12-01",
       "data_pagamento": "2026-12-10",
       "valor": 2.203663,
-      "valor_anterior": null,
-      "variacao_pct": null,
+      "valor_anterior": 2.203663,
+      "variacao_pct": 0.0,
       "periodo_referencia": "Novembro-2026",
       "isento_ir": false,
       "tipo_provento": "Amortização",
@@ -2521,6 +2572,17 @@
   ],
   "fatos_relevantes": [
     {
+      "ticker": "ALZR11",
+      "nome_fundo": "Alianza Trust Renda Imobiliária FII",
+      "setor": "Tijolo Multissetorial",
+      "data_anuncio": "2026-12-01T09:47:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1398286,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398286"
+    },
+    {
       "ticker": "HGRE11",
       "nome_fundo": "Pátria Escritórios FII",
       "setor": "Escritórios",
@@ -3292,6 +3354,56 @@
     }
   ],
   "relatorios_gerenciais": [
+    {
+      "ticker": "CPTS11",
+      "nome_fundo": "Capitânia Securities II FII",
+      "setor": "FOFs/Hedge Funds",
+      "data_anuncio": "2026-12-01T11:38:00",
+      "data_referencia": "30/10/2026",
+      "fnet_id": 1398424,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398424"
+    },
+    {
+      "ticker": "CLIN11",
+      "nome_fundo": "Clave Índices de Preços FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T10:43:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1398369,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398369"
+    },
+    {
+      "ticker": "BTCI11",
+      "nome_fundo": "BTG Pactual Crédito Imobiliário FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T10:41:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1398366,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398366"
+    },
+    {
+      "ticker": "BTCI11",
+      "nome_fundo": "BTG Pactual Crédito Imobiliário FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T10:32:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1398351,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398351"
+    },
+    {
+      "ticker": "KOPA11",
+      "nome_fundo": "KOPA11",
+      "setor": "FI-Agro",
+      "data_anuncio": "2026-12-01T09:55:00",
+      "data_referencia": "31/10/2026",
+      "fnet_id": 1398294,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398294"
+    },
     {
       "ticker": "RCRB11",
       "nome_fundo": "Rio Bravo Renda Corporativa FII",
