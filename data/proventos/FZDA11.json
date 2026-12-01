@@ -1,6 +1,6 @@
 {
   "ticker": "FZDA11",
-  "ultima_atualizacao": "2026-10-02T06:23:26",
+  "ultima_atualizacao": "2026-12-01T12:50:09",
   "fonte": "statusinvest+fnet",
   "proventos": [
     {
@@ -31,6 +31,12 @@
       "data_com": "2026-09-30",
       "data_pagamento": "2026-10-07",
       "valor": 1.03225807,
+      "tipo": "Rendimento"
+    },
+    {
+      "data_com": "2026-11-30",
+      "data_pagamento": "2026-12-07",
+      "valor": 0.26959519,
       "tipo": "Rendimento"
     }
   ]

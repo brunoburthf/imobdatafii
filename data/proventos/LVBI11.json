@@ -1,6 +1,6 @@
 {
   "ticker": "LVBI11",
-  "ultima_atualizacao": "2026-11-03T07:21:21",
+  "ultima_atualizacao": "2026-12-01T12:50:09",
   "fonte": "statusinvest+fnet",
   "proventos": [
     {
@@ -571,6 +571,12 @@
       "data_com": "2026-10-30",
       "data_pagamento": "2026-11-09",
       "valor": 0.8,
+      "tipo": "Rendimento"
+    },
+    {
+      "data_com": "2026-11-30",
+      "data_pagamento": "2026-12-07",
+      "valor": 1.0,
       "tipo": "Rendimento"
     }
   ]

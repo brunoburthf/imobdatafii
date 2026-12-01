@@ -1,6 +1,6 @@
 {
   "ticker": "BCRI11",
-  "ultima_atualizacao": "2026-10-31T06:25:21",
+  "ultima_atualizacao": "2026-12-01T12:50:09",
   "fonte": "statusinvest+fnet",
   "proventos": [
     {
@@ -769,6 +769,12 @@
       "data_com": "2026-10-30",
       "data_pagamento": "2026-11-13",
       "valor": 0.7,
+      "tipo": "Rendimento"
+    },
+    {
+      "data_com": "2026-11-30",
+      "data_pagamento": "2026-12-15",
+      "valor": 0.63,
       "tipo": "Rendimento"
     }
   ]
