@@ -1,7 +1,75 @@
 {
-  "atualizado_em": "01/12/2026 18:27",
+  "atualizado_em": "02/12/2026 11:38",
   "janela_dias": 30,
   "dividendos": [
+    {
+      "ticker": "RBRR11",
+      "nome_fundo": "FII RBR Rendimento High Grade",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T18:31:00",
+      "data_com": "2026-12-02",
+      "data_pagamento": "2026-12-10",
+      "valor": 2.203663,
+      "valor_anterior": 2.203663,
+      "variacao_pct": 0.0,
+      "periodo_referencia": "Novembro-2026",
+      "isento_ir": false,
+      "tipo_provento": "Amortização",
+      "fnet_id": 1398984,
+      "fnet_versao": 3,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398984"
+    },
+    {
+      "ticker": "GGRC11",
+      "nome_fundo": "Ggr Covepi Renda FII",
+      "setor": "Logística",
+      "data_anuncio": "2026-12-01T17:01:00",
+      "data_com": "2026-12-01",
+      "data_pagamento": "2026-12-08",
+      "valor": 0.1,
+      "valor_anterior": 0.1,
+      "variacao_pct": 0.0,
+      "periodo_referencia": "11-2026",
+      "isento_ir": true,
+      "tipo_provento": "Rendimento",
+      "fnet_id": 1398820,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398820"
+    },
+    {
+      "ticker": "RPRI11",
+      "nome_fundo": "Rbr Premium Recebíveis Imobiliários FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T16:38:00",
+      "data_com": "2026-12-02",
+      "data_pagamento": "2026-12-10",
+      "valor": 4.0990535,
+      "valor_anterior": 4.0990535,
+      "variacao_pct": 0.0,
+      "periodo_referencia": "Novembro",
+      "isento_ir": false,
+      "tipo_provento": "Amortização",
+      "fnet_id": 1398786,
+      "fnet_versao": 4,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398786"
+    },
+    {
+      "ticker": "VCJR11",
+      "nome_fundo": "Vectis Juros Real FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T16:36:00",
+      "data_com": "2026-12-02",
+      "data_pagamento": "2026-12-10",
+      "valor": 2.43167674,
+      "valor_anterior": 2.4311,
+      "variacao_pct": 0.0002372341738308137,
+      "periodo_referencia": "Novembro",
+      "isento_ir": false,
+      "tipo_provento": "Amortização",
+      "fnet_id": 1398781,
+      "fnet_versao": 6,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398781"
+    },
     {
       "ticker": "VCJR11",
       "nome_fundo": "Vectis Juros Real FII",
@@ -2572,6 +2640,94 @@
   ],
   "fatos_relevantes": [
     {
+      "ticker": "GRUL11",
+      "nome_fundo": "Icatu Vanguarda Gru Logístico FII",
+      "setor": "Logística",
+      "data_anuncio": "2026-12-02T08:31:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1399250,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399250"
+    },
+    {
+      "ticker": "RBRR11",
+      "nome_fundo": "FII RBR Rendimento High Grade",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T20:41:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1399184,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399184"
+    },
+    {
+      "ticker": "VCJR11",
+      "nome_fundo": "Vectis Juros Real FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T19:56:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1399158,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399158"
+    },
+    {
+      "ticker": "RPRI11",
+      "nome_fundo": "Rbr Premium Recebíveis Imobiliários FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-01T19:54:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1399157,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399157"
+    },
+    {
+      "ticker": "HGRE11",
+      "nome_fundo": "Pátria Escritórios FII",
+      "setor": "Escritórios",
+      "data_anuncio": "2026-12-01T19:23:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1399096,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399096"
+    },
+    {
+      "ticker": "TRBL11",
+      "nome_fundo": "Tellus Rio Bravo Renda Logística FII",
+      "setor": "Logística",
+      "data_anuncio": "2026-12-01T18:28:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1398976,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398976"
+    },
+    {
+      "ticker": "VISC11",
+      "nome_fundo": "Vinci Shopping Centers FII",
+      "setor": "Shoppings",
+      "data_anuncio": "2026-12-01T18:05:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1398922,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398922"
+    },
+    {
+      "ticker": "VISC11",
+      "nome_fundo": "Vinci Shopping Centers FII",
+      "setor": "Shoppings",
+      "data_anuncio": "2026-12-01T16:25:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1398764,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398764"
+    },
+    {
       "ticker": "ALZR11",
       "nome_fundo": "Alianza Trust Renda Imobiliária FII",
       "setor": "Tijolo Multissetorial",
@@ -3354,6 +3510,36 @@
     }
   ],
   "relatorios_gerenciais": [
+    {
+      "ticker": "BTLG11",
+      "nome_fundo": "BTG Pactual Logística FII",
+      "setor": "Logística",
+      "data_anuncio": "2026-12-02T08:18:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1399248,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399248"
+    },
+    {
+      "ticker": "HTMX11",
+      "nome_fundo": "Hotel Maxinvest FII",
+      "setor": "Tijolo Multissetorial",
+      "data_anuncio": "2026-12-01T18:50:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1399066,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399066"
+    },
+    {
+      "ticker": "GZIT11",
+      "nome_fundo": "Gazit Malls FII",
+      "setor": "Shoppings",
+      "data_anuncio": "2026-12-01T18:10:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1398928,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1398928"
+    },
     {
       "ticker": "CPTS11",
       "nome_fundo": "Capitânia Securities II FII",
