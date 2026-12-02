@@ -8,7 +8,7 @@
        servidor local não manda esses headers). -->
   <meta http-equiv="Cache-Control" content="no-store">
   <title>Panorama Diário — ImobData</title>
-  <link rel="stylesheet" href="css/style.css?v=8" />
+  <link rel="stylesheet" href="css/style.css?v=9" />
 </head>
 <body>
 
@@ -48,8 +48,12 @@
           Panorama de mercado · Pregão de <span id="panorama-atualizado">—</span>
           · Var. dia, mês e 12m em retorno total (ajustado por proventos), fonte COTAHIST B3
         </p>
-        <button type="button" id="btn-copiar-imagem" class="pan-btn-copiar"
-                onclick="copiarImagemTabelas()">📋 Copiar tabelas</button>
+        <div class="pan-topbar-acoes">
+          <button type="button" id="btn-copiar-imagem" class="pan-btn-copiar"
+                  onclick="copiarImagemTabelas()">📋 Copiar tabelas</button>
+          <button type="button" id="btn-baixar-excel-panorama" class="pan-btn-copiar"
+                  onclick="baixarExcelPanorama()">📥 Baixar Excel</button>
+        </div>
       </div>
 
       <!-- Área capturada pelo botão "Copiar tabelas" (só as tabelas). -->
@@ -145,6 +149,6 @@
   <script src="js/firebase-auth.js"></script>
   <script src="js/local.js"></script>
   <script>guardValuation();</script>
-  <script src="js/panorama_diario.js?v=10"></script>
+  <script src="js/panorama_diario.js?v=11"></script>
 </body>
 </html>

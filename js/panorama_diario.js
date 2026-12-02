@@ -391,6 +391,175 @@ async function _copiarComoImagem(alvoId, btnId, nomeArquivo) {
 function copiarImagemTabelas() {
   _copiarComoImagem("panorama-tabelas", "btn-copiar-imagem", "panorama_diario.png");
 }
+
+// ── Baixar Excel com a MESMA formatação da tela ─────────────────────────────
+// O SheetJS usado em relatorio_mensal.js/estudo_eleicoes.js (build "community")
+// não grava estilo de célula — só dados. Pra preservar cabeçalho laranja,
+// negrito, cores verde/vermelho e bordas exatamente como na tela, geramos o
+// XML do formato "SpreadsheetML 2003" na mão (sem lib nenhuma): é o único
+// formato de Excel com suporte a estilo que dá pra escrever por string, livre
+// de licença. Abre direto no Excel com duplo clique; o Excel mostra um aviso
+// de "formato difere da extensão" (o conteúdo é XML, a extensão é .xls) — é
+// esperado, é só clicar em "Sim".
+//
+// Lê o estado JÁ RENDERIZADO no DOM (não recalcula nada), pra garantir que o
+// Excel saia idêntico ao que está na tela: respeita a lista de ofertados
+// editada pelo usuário, a ordenação e os valores exibidos.
+
+function _escXml(s) {
+  return String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+// Decide o estilo de uma célula pelo mesmo critério visual da tela:
+// classe pan-ticker → ticker em negrito; pan-pos/pan-neg → cor de variação;
+// "num" plain dentro de linha pan-linha-indice (IFIX) → negrito neutro;
+// "num" plain fora dela → neutro normal.
+function _celulaDoTd(td, linhaEhIndice) {
+  const cls = td.className || "";
+  let styleId = "sNum";
+  if (cls.includes("pan-ticker")) styleId = "sTicker";
+  else if (cls.includes("pan-pos")) styleId = "sPos";
+  else if (cls.includes("pan-neg")) styleId = "sNeg";
+  else if (cls.includes("num")) styleId = linhaEhIndice ? "sNumBold" : "sNum";
+  else styleId = "sNomeCell";
+  return { texto: td.textContent.trim(), styleId };
+}
+
+function _linhaXml(celulas) {
+  return "<Row>" + celulas.map(c =>
+    `<Cell ss:StyleID="${c.styleId}" ss:MergeAcross="${c.merge || 0}">` +
+    `<Data ss:Type="String">${_escXml(c.texto)}</Data></Cell>`
+  ).join("") + "</Row>";
+}
+
+function _tituloXml(texto, mergeAcross) {
+  return _linhaXml([{ texto, styleId: "sTitulo", merge: mergeAcross }]);
+}
+
+// Lê uma tabela com <thead> (blocos "Fundos Ofertados" e "Setores + IFIX").
+function _xmlTabelaComHead(tabela, nCols) {
+  const linhas = [];
+  const headCells = tabela.querySelectorAll("thead th");
+  linhas.push(_linhaXml(Array.from(headCells).map(th => ({
+    texto: th.textContent.trim(),
+    styleId: th.className.includes("num") ? "sHeaderNum" : "sHeader",
+  }))));
+  tabela.querySelectorAll("tbody tr").forEach(tr => {
+    const ehIndice = tr.className.includes("pan-linha-indice");
+    const tds = Array.from(tr.querySelectorAll("td"));
+    if (tds.length === 1) { linhas.push(_linhaXml([{ texto: tds[0].textContent.trim(), styleId: "sNomeCell", merge: nCols - 1 }])); return; }
+    linhas.push(_linhaXml(tds.map(td => _celulaDoTd(td, ehIndice))));
+  });
+  return linhas.join("");
+}
+
+// Lê um bloco de "maiores variações" (sem thead): Ticker | Fundo | Variação.
+// A barra proporcional da tela é só decorativa (sem valor numérico próprio) —
+// vira a coluna "Fundo", mais útil numa planilha do que uma barra sem escala.
+function _xmlBlocoMovers(tbody, tituloBloco) {
+  const linhas = [_tituloXml(tituloBloco, 2)];
+  linhas.push(_linhaXml([
+    { texto: "Fundo", styleId: "sHeader" },
+    { texto: "Nome", styleId: "sHeader" },
+    { texto: "Var. dia", styleId: "sHeaderNum" },
+  ]));
+  const trs = Array.from(tbody.querySelectorAll("tr"));
+  if (!trs.length || trs[0].querySelector("td.pan-vazio")) {
+    linhas.push(_linhaXml([{ texto: "—", styleId: "sNomeCell", merge: 2 }]));
+    return linhas.join("");
+  }
+  trs.forEach(tr => {
+    const tds = tr.querySelectorAll("td");
+    const ticker = tds[0].textContent.trim();
+    const valorTd = tds[2];
+    // tr.title traz "Nome do fundo" ou "Nome — preço X%, com provento Y%".
+    const nome = (tr.title || "").split(" — ")[0];
+    linhas.push(_linhaXml([
+      { texto: ticker, styleId: "sTicker" },
+      { texto: nome, styleId: "sNomeCell" },
+      { texto: valorTd.textContent.trim(), styleId: valorTd.className.includes("pan-neg") ? "sNeg" : "sPos" },
+    ]));
+  });
+  return linhas.join("");
+}
+
+const PANORAMA_XML_STYLES = `
+  <Style ss:ID="sTitulo"><Font ss:Bold="1" ss:Size="13" ss:Color="#111111"/></Style>
+  <Style ss:ID="sHeader"><Interior ss:Color="#FF6200" ss:Pattern="Solid"/><Font ss:Bold="1" ss:Color="#FFFFFF"/><Alignment ss:Horizontal="Left"/></Style>
+  <Style ss:ID="sHeaderNum"><Interior ss:Color="#FF6200" ss:Pattern="Solid"/><Font ss:Bold="1" ss:Color="#FFFFFF"/><Alignment ss:Horizontal="Right"/></Style>
+  <Style ss:ID="sTicker"><Font ss:Bold="1" ss:Color="#111111"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#111111"/></Borders></Style>
+  <Style ss:ID="sNomeCell"><Font ss:Color="#111111"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#111111"/></Borders></Style>
+  <Style ss:ID="sNum"><Font ss:Color="#111111"/><Alignment ss:Horizontal="Right"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#111111"/></Borders></Style>
+  <Style ss:ID="sNumBold"><Font ss:Bold="1" ss:Color="#111111"/><Alignment ss:Horizontal="Right"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#111111"/></Borders></Style>
+  <Style ss:ID="sPos"><Font ss:Bold="1" ss:Color="#00B050"/><Alignment ss:Horizontal="Right"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#111111"/></Borders></Style>
+  <Style ss:ID="sNeg"><Font ss:Bold="1" ss:Color="#EC0C00"/><Alignment ss:Horizontal="Right"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#111111"/></Borders></Style>
+  <Style ss:ID="sNota"><Font ss:Italic="1" ss:Color="#FF6200" ss:Size="9"/></Style>
+`.trim();
+
+function _montarXmlPanorama() {
+  const linhas = [];
+
+  linhas.push(_tituloXml(`Panorama de mercado — Pregão de ${document.getElementById("panorama-atualizado").textContent}`, 5));
+  linhas.push(_linhaXml([{ texto: "", styleId: "sNomeCell" }]));
+
+  linhas.push(_tituloXml("Variações dos Fundos Ofertados", 5));
+  linhas.push(_xmlTabelaComHead(document.querySelectorAll(".pan-tabela")[0], 6));
+  linhas.push(_linhaXml([{ texto: "*Último dividendo pago por cota (R$). **Considerando o último dividendo anualizado.", styleId: "sNota", merge: 5 }]));
+  linhas.push(_linhaXml([{ texto: "", styleId: "sNomeCell" }]));
+
+  linhas.push(_tituloXml("Acompanhe o mercado de FIIs", 4));
+  linhas.push(_xmlTabelaComHead(document.querySelectorAll(".pan-tabela")[1], 5));
+  linhas.push(_linhaXml([{ texto: "*Dividend Yield dos últimos 12 meses, considerando os preços atuais. Índices ponderados pelo IFIX.", styleId: "sNota", merge: 4 }]));
+  linhas.push(_linhaXml([{ texto: "", styleId: "sNomeCell" }]));
+
+  linhas.push(_tituloXml("Maiores Variações FIIs", 2));
+  linhas.push(_xmlBlocoMovers(document.getElementById("pan-fii-altas"), "▲ Maiores Altas do dia"));
+  linhas.push(_xmlBlocoMovers(document.getElementById("pan-fii-baixas"), "▼ Maiores Baixas do dia"));
+  linhas.push(_linhaXml([{ texto: "", styleId: "sNomeCell" }]));
+
+  linhas.push(_tituloXml("Maiores Variações FI-Infra", 2));
+  linhas.push(_xmlBlocoMovers(document.getElementById("pan-infra-altas"), "▲ Maiores Altas do dia"));
+  linhas.push(_xmlBlocoMovers(document.getElementById("pan-infra-baixas"), "▼ Maiores Baixas do dia"));
+
+  const colunas = [110, 95, 85, 85, 90, 85].map(w => `<Column ss:Width="${w}"/>`).join("");
+
+  return `<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+ <Styles>${PANORAMA_XML_STYLES}</Styles>
+ <Worksheet ss:Name="Panorama Diario">
+  <Table>${colunas}
+   ${linhas.join("\n   ")}
+  </Table>
+ </Worksheet>
+</Workbook>`;
+}
+
+function baixarExcelPanorama() {
+  const btn = document.getElementById("btn-baixar-excel-panorama");
+  const txt = btn.textContent;
+  try {
+    const xml = _montarXmlPanorama();
+    const blob = new Blob(["﻿" + xml], { type: "application/vnd.ms-excel;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    const dataArq = (_varDia && _varDia.data) || new Date().toISOString().slice(0, 10);
+    a.download = `panorama_diario_${dataArq}.xls`;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    URL.revokeObjectURL(a.href);
+    btn.textContent = "✓ Baixado!";
+  } catch (e) {
+    console.error("baixarExcelPanorama:", e);
+    btn.textContent = "✕ Falhou";
+  } finally {
+    setTimeout(() => { btn.textContent = txt; }, 2200);
+  }
+}
+
 // ── Boot ────────────────────────────────────────────────────────────────────
 
 async function iniciarPanorama() {

@@ -4875,6 +4875,7 @@ main[data-card] th.sort-ativo .sort-icon {
   display: flex; align-items: center; justify-content: space-between;
   gap: 12px; margin: 0 0 18px;
 }
+.pan-topbar-acoes { display: flex; gap: 8px; flex-wrap: wrap; flex-shrink: 0; }
 /* Aviso de preços defasados/indisponíveis (raw.githubusercontent com 429). */
 .pan-aviso {
   background: #fff4e8; border: 1px solid #FF6200; border-radius: 7px;
