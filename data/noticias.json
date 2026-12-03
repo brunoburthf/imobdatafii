@@ -1,7 +1,24 @@
 {
-  "atualizado_em": "02/12/2026 11:38",
+  "atualizado_em": "03/12/2026 10:11",
   "janela_dias": 30,
   "dividendos": [
+    {
+      "ticker": "EGAF11",
+      "nome_fundo": "EGAF11",
+      "setor": "FI-Agro",
+      "data_anuncio": "2026-12-02T17:04:00",
+      "data_com": "2026-12-02",
+      "data_pagamento": "2026-12-09",
+      "valor": 1.13,
+      "valor_anterior": 1.21,
+      "variacao_pct": -0.06611570247933896,
+      "periodo_referencia": "11-2026",
+      "isento_ir": true,
+      "tipo_provento": "Rendimento",
+      "fnet_id": 1399769,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399769"
+    },
     {
       "ticker": "RBRR11",
       "nome_fundo": "FII RBR Rendimento High Grade",
@@ -61,8 +78,8 @@
       "data_com": "2026-12-02",
       "data_pagamento": "2026-12-10",
       "valor": 2.43167674,
-      "valor_anterior": 2.4311,
-      "variacao_pct": 0.0002372341738308137,
+      "valor_anterior": 2.43167674,
+      "variacao_pct": 0.0,
       "periodo_referencia": "Novembro",
       "isento_ir": false,
       "tipo_provento": "Amortização",
@@ -2640,6 +2657,94 @@
   ],
   "fatos_relevantes": [
     {
+      "ticker": "BRCR11",
+      "nome_fundo": "BTG Pactual Corporate Office Fund FII",
+      "setor": "Escritórios",
+      "data_anuncio": "2026-12-02T20:24:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1400079,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1400079"
+    },
+    {
+      "ticker": "BPML11",
+      "nome_fundo": "BTG Pactual Shoppings FII",
+      "setor": "Shoppings",
+      "data_anuncio": "2026-12-02T20:22:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1400076,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1400076"
+    },
+    {
+      "ticker": "BRCR11",
+      "nome_fundo": "BTG Pactual Corporate Office Fund FII",
+      "setor": "Escritórios",
+      "data_anuncio": "2026-12-02T19:49:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1400045,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1400045"
+    },
+    {
+      "ticker": "AIEC11",
+      "nome_fundo": "Arch Edifícios Corporativos FII",
+      "setor": "Escritórios",
+      "data_anuncio": "2026-12-02T19:01:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1399979,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399979"
+    },
+    {
+      "ticker": "RBRP11",
+      "nome_fundo": "FII Rbr Properties",
+      "setor": "Escritórios",
+      "data_anuncio": "2026-12-02T18:55:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1399975,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399975"
+    },
+    {
+      "ticker": "BROF11",
+      "nome_fundo": "Brpr Corporate Offices FII",
+      "setor": "Escritórios",
+      "data_anuncio": "2026-12-02T14:53:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1399624,
+      "fnet_versao": 2,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399624"
+    },
+    {
+      "ticker": "BROF11",
+      "nome_fundo": "Brpr Corporate Offices FII",
+      "setor": "Escritórios",
+      "data_anuncio": "2026-12-02T11:02:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1399369,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399369"
+    },
+    {
+      "ticker": "IBBP11",
+      "nome_fundo": "Invista Brazilian Business Park FII",
+      "setor": "Tijolo Multissetorial",
+      "data_anuncio": "2026-12-02T11:00:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1399365,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399365"
+    },
+    {
       "ticker": "GRUL11",
       "nome_fundo": "Icatu Vanguarda Gru Logístico FII",
       "setor": "Logística",
@@ -3510,6 +3615,86 @@
     }
   ],
   "relatorios_gerenciais": [
+    {
+      "ticker": "MXRF11",
+      "nome_fundo": "Maxi Renda FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-02T18:35:00",
+      "data_referencia": "30/10/2026",
+      "fnet_id": 1399950,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399950"
+    },
+    {
+      "ticker": "BTLG11",
+      "nome_fundo": "BTG Pactual Logística FII",
+      "setor": "Logística",
+      "data_anuncio": "2026-12-02T18:28:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1399923,
+      "fnet_versao": 2,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399923"
+    },
+    {
+      "ticker": "KNRI11",
+      "nome_fundo": "Kinea Renda Imobiliária FII",
+      "setor": "Tijolo Multissetorial",
+      "data_anuncio": "2026-12-02T18:19:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1399896,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399896"
+    },
+    {
+      "ticker": "LIFE11",
+      "nome_fundo": "Life Capital Partners FII",
+      "setor": "FOFs/Hedge Funds",
+      "data_anuncio": "2026-12-02T18:01:00",
+      "data_referencia": "30/10/2026",
+      "fnet_id": 1399859,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399859"
+    },
+    {
+      "ticker": "XPSF11",
+      "nome_fundo": "Xp Selection Fundo de FII",
+      "setor": "FOFs/Hedge Funds",
+      "data_anuncio": "2026-12-02T14:30:00",
+      "data_referencia": "31/10/2026",
+      "fnet_id": 1399605,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399605"
+    },
+    {
+      "ticker": "KORE11",
+      "nome_fundo": "Kinea Oportunidades Real Estate FII",
+      "setor": "Escritórios",
+      "data_anuncio": "2026-12-02T09:49:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1399312,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399312"
+    },
+    {
+      "ticker": "KFOF11",
+      "nome_fundo": "Fundo de Fundos de Investimento Imobiliário Kinea FII",
+      "setor": "FOFs/Hedge Funds",
+      "data_anuncio": "2026-12-02T09:47:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1399309,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399309"
+    },
+    {
+      "ticker": "KFOF11",
+      "nome_fundo": "Fundo de Fundos de Investimento Imobiliário Kinea FII",
+      "setor": "FOFs/Hedge Funds",
+      "data_anuncio": "2026-12-02T09:41:00",
+      "data_referencia": "02/12/2026",
+      "fnet_id": 1399304,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1399304"
+    },
     {
       "ticker": "BTLG11",
       "nome_fundo": "BTG Pactual Logística FII",
