@@ -1,7 +1,24 @@
 {
-  "atualizado_em": "04/12/2026 13:53",
+  "atualizado_em": "04/12/2026 21:28",
   "janela_dias": 30,
   "dividendos": [
+    {
+      "ticker": "FATN11",
+      "nome_fundo": "Brc Renda Corporativa FII",
+      "setor": "Escritórios",
+      "data_anuncio": "2026-12-04T16:54:00",
+      "data_com": "2026-12-04",
+      "data_pagamento": "2026-12-14",
+      "valor": 0.8,
+      "valor_anterior": 0.8,
+      "variacao_pct": 0.0,
+      "periodo_referencia": "novembro/2026",
+      "isento_ir": true,
+      "tipo_provento": "Rendimento",
+      "fnet_id": 1402247,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402247"
+    },
     {
       "ticker": "EGAF11",
       "nome_fundo": "EGAF11",
@@ -2639,6 +2656,17 @@
     }
   ],
   "fatos_relevantes": [
+    {
+      "ticker": "TRBL11",
+      "nome_fundo": "Tellus Rio Bravo Renda Logística FII",
+      "setor": "Logística",
+      "data_anuncio": "2026-12-04T18:15:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1402411,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1402411"
+    },
     {
       "ticker": "GARE11",
       "nome_fundo": "Guardian Real Estate FII",
