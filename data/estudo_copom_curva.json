@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T16:51:53",
+  "atualizado_em": "2026-12-04T22:10:16",
   "fontes": [
     "data/selic/ciclos.json",
     "data/ntnb/curva_diaria.json"
@@ -40,21 +40,21 @@
       "pre_inicio": -0.8234,
       "inicio_fim": -1.4496,
       "pre_fim": -2.273,
-      "fim_pos": 0.1529,
+      "fim_pos": 0.1019,
       "transmissao": 0.3424
     },
     "ytm_10a": {
       "pre_inicio": -0.5685,
       "inicio_fim": -1.0023,
       "pre_fim": -1.5707,
-      "fim_pos": 0.1142,
+      "fim_pos": 0.0686,
       "transmissao": 0.2125
     },
     "ytm_12a": {
       "pre_inicio": -0.6111,
       "inicio_fim": -0.9703,
       "pre_fim": -1.2941,
-      "fim_pos": 0.1137,
+      "fim_pos": 0.0727,
       "transmissao": 0.1763
     },
     "slope_12a_2a": {
@@ -84,21 +84,21 @@
       "pre_inicio": -0.8735,
       "inicio_fim": -1.0368,
       "pre_fim": -1.9103,
-      "fim_pos": 0.281,
+      "fim_pos": 0.219,
       "transmissao": 0.3461
     },
     "ytm_10a": {
       "pre_inicio": -0.6183,
       "inicio_fim": -0.6474,
       "pre_fim": -1.2658,
-      "fim_pos": 0.225,
+      "fim_pos": 0.17,
       "transmissao": 0.2063
     },
     "ytm_12a": {
       "pre_inicio": -0.654,
       "inicio_fim": -0.6221,
       "pre_fim": -0.9786,
-      "fim_pos": 0.2164,
+      "fim_pos": 0.1666,
       "transmissao": 0.1686
     },
     "slope_12a_2a": {
@@ -810,7 +810,13 @@
           "curvature": null
         },
         "T_pos": {
-          "data_efetiva": null
+          "data_efetiva": "2026-12-03",
+          "ytm_2a": null,
+          "ytm_5a": 7.4376,
+          "ytm_10a": 7.1601,
+          "ytm_12a": 7.15,
+          "slope_12a_2a": null,
+          "curvature": null
         }
       },
       "deltas": {
@@ -825,21 +831,21 @@
           "pre_inicio": 0.1075,
           "inicio_fim": -0.2978,
           "pre_fim": -0.1903,
-          "fim_pos": null,
+          "fim_pos": -0.153,
           "transmissao": 0.1522
         },
         "ytm_10a": {
           "pre_inicio": 0.1025,
           "inicio_fim": -0.0387,
           "pre_fim": 0.0638,
-          "fim_pos": null,
+          "fim_pos": -0.1597,
           "transmissao": -0.051
         },
         "ytm_12a": {
           "pre_inicio": 0.0605,
           "inicio_fim": 0.0386,
           "pre_fim": 0.0991,
-          "fim_pos": null,
+          "fim_pos": -0.1325,
           "transmissao": -0.0793
         },
         "slope_12a_2a": {
@@ -1711,7 +1717,13 @@
           "curvature": null
         },
         "T_pos": {
-          "data_efetiva": null
+          "data_efetiva": "2026-12-03",
+          "ytm_2a": null,
+          "ytm_5a": 7.4376,
+          "ytm_10a": 7.1601,
+          "ytm_12a": 7.15,
+          "slope_12a_2a": null,
+          "curvature": null
         }
       },
       "deltas": {
@@ -1726,21 +1738,21 @@
           "pre_inicio": 0.1075,
           "inicio_fim": -0.2978,
           "pre_fim": -0.1903,
-          "fim_pos": null,
+          "fim_pos": -0.153,
           "transmissao": 0.1522
         },
         "ytm_10a": {
           "pre_inicio": 0.1025,
           "inicio_fim": -0.0387,
           "pre_fim": 0.0638,
-          "fim_pos": null,
+          "fim_pos": -0.1597,
           "transmissao": -0.051
         },
         "ytm_12a": {
           "pre_inicio": 0.0605,
           "inicio_fim": 0.0386,
           "pre_fim": 0.0991,
-          "fim_pos": null,
+          "fim_pos": -0.1325,
           "transmissao": -0.0793
         },
         "slope_12a_2a": {
