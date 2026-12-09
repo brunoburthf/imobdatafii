@@ -1,7 +1,7 @@
 {
   "ticker": "PATL11",
-  "ultima_atualizacao": "2026-08-03T11:10:34",
-  "fonte": "statusinvest",
+  "ultima_atualizacao": "2026-12-09T12:32:19",
+  "fonte": "statusinvest+fnet",
   "proventos": [
     {
       "data_com": "2020-08-31",
@@ -421,6 +421,12 @@
       "data_com": "2026-06-30",
       "data_pagamento": "2026-07-07",
       "valor": 7.26,
+      "tipo": "Amortização"
+    },
+    {
+      "data_com": "2026-12-15",
+      "data_pagamento": "2026-12-22",
+      "valor": 0.66602607,
       "tipo": "Amortização"
     }
   ]
