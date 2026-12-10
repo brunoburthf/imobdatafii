@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "09/12/2026 18:21",
+  "atualizado_em": "10/12/2026 20:07",
   "fonte": "CVM Dados Abertos (oferta_distribuicao.csv + oferta_resolucao_160.csv)",
   "janela_meses": 120,
   "ofertas": [
@@ -9158,8 +9158,8 @@
       "data_protocolo": "2026-09-03",
       "data_registro": "2026-09-03",
       "data_inicio": "2026-09-03",
-      "data_encerramento": "2026-11-03",
-      "ultimo_comunicado": "Registro Concedido",
+      "data_encerramento": "2026-11-09",
+      "ultimo_comunicado": "Oferta Encerrada",
       "data_comunicado": "",
       "status": "Encerrada",
       "emissao": 7,
@@ -9169,7 +9169,7 @@
       "preco_unitario": 0.540000019436793,
       "quantidade_total": 9260787.0,
       "valor_total": 5000825.16,
-      "valor_captado": 3999999.9239762365,
+      "valor_captado": 4982311.25933361,
       "oferta_inicial": false,
       "publico_alvo": "Profissional",
       "regime_distribuicao": "Melhores Esforços",
@@ -9183,8 +9183,8 @@
       "subscritores": {
         "Fundos de Investimento": {
           "n_investidores": 1,
-          "qtd_cotas": 7407407.0,
-          "valor_r": 3999999.9239762365
+          "qtd_cotas": 9226502.0,
+          "valor_r": 4982311.25933361
         }
       },
       "fnet_inicio": null,
@@ -11876,11 +11876,7 @@
         }
       },
       "fnet_inicio": null,
-      "fnet_encerramento": {
-        "data": "2026-09-10",
-        "fnet_id": 1314888,
-        "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1314888"
-      }
+      "fnet_encerramento": null
     },
     {
       "ticker": "0SRM11",
@@ -27265,7 +27261,7 @@
       "destinacao_recursos": "Preponderantemente a aquisição de empreendimentos imobiliários (nos termos descritos no Anexo ao regulamento), bem como, outros títulos e valores mobiliários, conforme definições e limites descritos no Anexo ao regulamento.",
       "fonte_csv": "res_160",
       "subscritores": {},
-      "_status_inferido": "registro 2025-12-19 + paga proventos ha 344d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2025-12-19 + paga proventos ha 345d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -45473,7 +45469,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2025-05-12 + paga proventos ha 376d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2025-05-12 + paga proventos ha 377d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -66181,7 +66177,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2024-03-08 + paga proventos ha 985d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2024-03-08 + paga proventos ha 986d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -84158,7 +84154,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2022-08-15 + paga proventos ha 1561d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2022-08-15 + paga proventos ha 1562d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -85893,7 +85889,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2021-06-07 + paga proventos ha 1988d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2021-06-07 + paga proventos ha 1989d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -137096,16 +137092,6 @@
       "fnet_id": 1337248,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1337248"
-    },
-    {
-      "ticker": "TRXF11",
-      "nome_pregao": "FII TRX REAL",
-      "tipo": "Encerramento",
-      "tipo_completo": "Anúncio de Encerramento",
-      "data_anuncio": "2026-09-10T20:34:00",
-      "fnet_id": 1315144,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1315144"
     }
   ]
 }
