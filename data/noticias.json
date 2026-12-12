@@ -1,7 +1,24 @@
 {
-  "atualizado_em": "11/12/2026 18:40",
+  "atualizado_em": "12/12/2026 06:31",
   "janela_dias": 30,
   "dividendos": [
+    {
+      "ticker": "TOPP11",
+      "nome_fundo": "Rbr Top Offices FII",
+      "setor": "Escritórios",
+      "data_anuncio": "2026-12-11T16:33:00",
+      "data_com": "2026-12-11",
+      "data_pagamento": "2026-12-18",
+      "valor": 0.45,
+      "valor_anterior": 0.45,
+      "variacao_pct": 0.0,
+      "periodo_referencia": "Novembro-2026",
+      "isento_ir": true,
+      "tipo_provento": "Rendimento",
+      "fnet_id": 1408513,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1408513"
+    },
     {
       "ticker": "CPTR11",
       "nome_fundo": "CPTR11",
@@ -2687,43 +2704,53 @@
       "fnet_id": 1379573,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1379573"
-    },
-    {
-      "ticker": "RBRY11",
-      "nome_fundo": "FII Rbr Crédito Imobiliário Estruturado",
-      "setor": "Crédito Imobiliário",
-      "data_anuncio": "2026-11-11T17:29:00",
-      "data_com": "2026-11-11",
-      "data_pagamento": "2026-11-18",
-      "valor": 1.0,
-      "valor_anterior": 1.0,
-      "variacao_pct": 0.0,
-      "periodo_referencia": "Outubro-2026",
-      "isento_ir": true,
-      "tipo_provento": "Rendimento",
-      "fnet_id": 1377116,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1377116"
-    },
-    {
-      "ticker": "RBRR11",
-      "nome_fundo": "FII RBR Rendimento High Grade",
-      "setor": "Crédito Imobiliário",
-      "data_anuncio": "2026-11-11T16:31:00",
-      "data_com": "2026-11-11",
-      "data_pagamento": "2026-11-18",
-      "valor": 0.59,
-      "valor_anterior": 0.73,
-      "variacao_pct": -0.1917808219178082,
-      "periodo_referencia": "Outubro-2026",
-      "isento_ir": true,
-      "tipo_provento": "Rendimento",
-      "fnet_id": 1376825,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1376825"
     }
   ],
   "fatos_relevantes": [
+    {
+      "ticker": "OUJP11",
+      "nome_fundo": "Ourinvest Jpp FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-11T20:00:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1409040,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1409040"
+    },
+    {
+      "ticker": "GARE11",
+      "nome_fundo": "Guardian Real Estate FII",
+      "setor": "Tijolo Multissetorial",
+      "data_anuncio": "2026-12-11T19:18:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1409006,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1409006"
+    },
+    {
+      "ticker": "HGRU11",
+      "nome_fundo": "Pátria Renda Urbana FII",
+      "setor": "Tijolo Multissetorial",
+      "data_anuncio": "2026-12-11T19:08:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1408940,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1408940"
+    },
+    {
+      "ticker": "URPR11",
+      "nome_fundo": "Urca Prime Renda FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-11T18:50:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1408906,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1408906"
+    },
     {
       "ticker": "HGLG11",
       "nome_fundo": "Pátria Log FII",
@@ -3603,31 +3630,29 @@
       "fnet_id": 1380393,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1380393"
-    },
-    {
-      "ticker": "TRXF11",
-      "nome_fundo": "Trx Real Estate FII",
-      "setor": "Tijolo Multissetorial",
-      "data_anuncio": "2026-11-11T19:27:00",
-      "categoria": "Comunicado ao Mercado",
-      "especie": null,
-      "fnet_id": 1377523,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1377523"
-    },
-    {
-      "ticker": "PMLL11",
-      "nome_fundo": "Genial Malls FII",
-      "setor": "Shoppings",
-      "data_anuncio": "2026-11-11T19:15:00",
-      "categoria": "Fato Relevante",
-      "especie": null,
-      "fnet_id": 1377511,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1377511"
     }
   ],
   "relatorios_gerenciais": [
+    {
+      "ticker": "VGHF11",
+      "nome_fundo": "Valora Hedge Fund FII",
+      "setor": "FOFs/Hedge Funds",
+      "data_anuncio": "2026-12-11T19:09:00",
+      "data_referencia": "31/10/2026",
+      "fnet_id": 1408987,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1408987"
+    },
+    {
+      "ticker": "AAZQ11",
+      "nome_fundo": "AAZQ11",
+      "setor": "FI-Agro",
+      "data_anuncio": "2026-12-11T19:00:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1408932,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1408932"
+    },
     {
       "ticker": "AIEC11",
       "nome_fundo": "Arch Edifícios Corporativos FII",
