@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 20:02",
+  "atualizado_em": "13/12/2026 19:29",
   "fonte": "CVM Dados Abertos (oferta_distribuicao.csv + oferta_resolucao_160.csv)",
   "janela_meses": 120,
   "ofertas": [
@@ -408,6 +408,88 @@
       "gestor": "FIELD GESTORA LTDA",
       "administrador": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
       "destinacao_recursos": "Adquirir os ativos previstos na política de investimento do fundo",
+      "fonte_csv": "res_160",
+      "subscritores": {},
+      "fnet_inicio": null,
+      "fnet_encerramento": null
+    },
+    {
+      "ticker": "0U5511",
+      "nome_fundo": "ORIGEM CAPITAL FII - RESPONSABILIDADE LIMITADA",
+      "setor": "FII (não-curado)",
+      "cnpj_emissor": "69905025000130",
+      "numero_processo": "SRE/3728/2026",
+      "numero_registro": "28751",
+      "tipo_oferta": "PRIMARIA",
+      "rito": "CVM 160 — Automático",
+      "modalidade": "OPD Aut Profissional - sem bookbuilding",
+      "lider": "TERRA INVESTIMENTOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+      "ofertante": "ORIGEM CAPITAL FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+      "data_protocolo": "2026-11-19",
+      "data_registro": "2026-11-19",
+      "data_inicio": "2026-11-19",
+      "data_encerramento": "",
+      "ultimo_comunicado": "Registro Concedido",
+      "data_comunicado": "",
+      "status": "Em distribuição",
+      "emissao": 1,
+      "serie": "",
+      "tipo_ativo": "Cotas de FII",
+      "tipo_fundo": "",
+      "preco_unitario": 1000.0,
+      "quantidade_total": 2000.0,
+      "valor_total": 2000000.0,
+      "valor_captado": null,
+      "oferta_inicial": true,
+      "publico_alvo": "Profissional",
+      "regime_distribuicao": "Melhores Esforços",
+      "bookbuilding": false,
+      "incentivado": false,
+      "sustentavel": false,
+      "gestor": "THERAS CAPITAL GESTÃO DE INVESTIMENTOS LTDA.",
+      "administrador": "MONETAR DTVM LTDA.",
+      "destinacao_recursos": "ADQUIRIR OS ATIVOS PREVISTOS NA POLÍTICA DE INVESTIMENTO DO FUNDO.",
+      "fonte_csv": "res_160",
+      "subscritores": {},
+      "fnet_inicio": null,
+      "fnet_encerramento": null
+    },
+    {
+      "ticker": "0U5511",
+      "nome_fundo": "ORIGEM CAPITAL FII - RESPONSABILIDADE LIMITADA",
+      "setor": "FII (não-curado)",
+      "cnpj_emissor": "69905025000130",
+      "numero_processo": "SRE/3716/2026",
+      "numero_registro": "28735",
+      "tipo_oferta": "PRIMARIA",
+      "rito": "CVM 160 — Automático",
+      "modalidade": "OPD Aut Profissional - sem bookbuilding",
+      "lider": "TERRA INVESTIMENTOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+      "ofertante": "ORIGEM CAPITAL FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
+      "data_protocolo": "2026-11-18",
+      "data_registro": "2026-11-18",
+      "data_inicio": "2026-11-18",
+      "data_encerramento": "",
+      "ultimo_comunicado": "Registro Concedido",
+      "data_comunicado": "",
+      "status": "Em distribuição",
+      "emissao": 1,
+      "serie": "",
+      "tipo_ativo": "Cotas de FII",
+      "tipo_fundo": "",
+      "preco_unitario": 1000.0,
+      "quantidade_total": 17000.0,
+      "valor_total": 17000000.0,
+      "valor_captado": null,
+      "oferta_inicial": true,
+      "publico_alvo": "Profissional",
+      "regime_distribuicao": "Melhores Esforços",
+      "bookbuilding": false,
+      "incentivado": false,
+      "sustentavel": false,
+      "gestor": "THERAS CAPITAL GESTÃO DE INVESTIMENTOS LTDA",
+      "administrador": "MONETAR DTVM LTDA",
+      "destinacao_recursos": "quaisquer direitos reais sobre bens imóveis ações, debêntures, bônus de subscrição, seus cupons, direitos e recibos de subscrição, certificados de depósito de valores mobiliários, cotas de fundos de investimento, notas promissórias, notas comerciais e quaisquer outros valores mobiliários, desde que se tratem de emissores registrados na CVM e cujas atividades preponderantes sejam permitidas aos FII ações ou cotas de sociedades cujo único propósito se enquadre entre as atividades permitidas aos FII IV - certificados de potencial adicional de construção emitidos com base na Resolução CVM nº 84",
       "fonte_csv": "res_160",
       "subscritores": {},
       "fnet_inicio": null,
@@ -2144,7 +2226,7 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "FII PAC MAN",
+      "ticker": "0TBD11",
       "nome_fundo": "FII PAC MAN",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "68948341000127",
@@ -2466,6 +2548,47 @@
       "gestor": "HIRE GESTÃO DE RECURSOS LTDA",
       "administrador": "VÓRTX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
       "destinacao_recursos": "Os recursos da 1ª Emissão serão destinados à aquisição de imóveis e direitos reais sobre imóveis ou Participação em SPE e ao desenvolvimento de imóveis já integrantes do patrimônio do Fundo.",
+      "fonte_csv": "res_160",
+      "subscritores": {},
+      "fnet_inicio": null,
+      "fnet_encerramento": null
+    },
+    {
+      "ticker": "0TBH11",
+      "nome_fundo": "FII SC DRE",
+      "setor": "FII (não-curado)",
+      "cnpj_emissor": "68950709000191",
+      "numero_processo": "SRE/2960/2026",
+      "numero_registro": "27817",
+      "tipo_oferta": "PRIMARIA",
+      "rito": "CVM 160 — Automático",
+      "modalidade": "OPD Aut Profissional - sem bookbuilding",
+      "lider": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "ofertante": "SC DRE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+      "data_protocolo": "2026-09-15",
+      "data_registro": "2026-09-15",
+      "data_inicio": "2026-09-15",
+      "data_encerramento": "",
+      "ultimo_comunicado": "Registro Concedido",
+      "data_comunicado": "",
+      "status": "Em distribuição",
+      "emissao": 1,
+      "serie": "",
+      "tipo_ativo": "Cotas de FII",
+      "tipo_fundo": "",
+      "preco_unitario": 1000.0,
+      "quantidade_total": 150000.0,
+      "valor_total": 150000000.0,
+      "valor_captado": null,
+      "oferta_inicial": true,
+      "publico_alvo": "Profissional",
+      "regime_distribuicao": "Melhores Esforços",
+      "bookbuilding": false,
+      "incentivado": false,
+      "sustentavel": false,
+      "gestor": "SH ASSET CAPITAL GESTÃO DE RECURSOS LTDA.",
+      "administrador": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+      "destinacao_recursos": "Ativos diversos de acordo com a política de investimentos",
       "fonte_csv": "res_160",
       "subscritores": {},
       "fnet_inicio": null,
@@ -3005,8 +3128,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 2371 - S",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2371 - S2 SMARTSAVE REAL ESTATE FII",
+      "ticker": "S2 SMARTSAVE REAL ESTATE FII",
+      "nome_fundo": "S2 SMARTSAVE REAL ESTATE FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "64636299000158",
       "numero_processo": "SRE/2763/2026",
@@ -5794,7 +5917,7 @@
     },
     {
       "ticker": "0RBW11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3472 - MASSARO FII RP LM",
+      "nome_fundo": "MASSARO FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "63879307000124",
       "numero_processo": "SRE/4085/2025",
@@ -5876,7 +5999,7 @@
     },
     {
       "ticker": "0RBX11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3474 - ZAMOR FII RP LM",
+      "nome_fundo": "ZAMOR FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "63879740000160",
       "numero_processo": "SRE/4074/2025",
@@ -6121,8 +6244,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 2553 - L",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2553 - LABINA MULTI ATIVOS FII RL",
+      "ticker": "LABINA MULTI ATIVOS IMOBILIÁRI",
+      "nome_fundo": "LABINA MULTI ATIVOS IMOBILIÁRIOS - FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "17374696000119",
       "numero_processo": "SRE/1893/2025",
@@ -6450,7 +6573,7 @@
     },
     {
       "ticker": "0HNP11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2524 - BOQ1 FIAGRO FII",
+      "nome_fundo": "BOQ1 FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUST",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "53190891000152",
       "numero_processo": "SRE/0046/2024",
@@ -7275,6 +7398,100 @@
       "fnet_encerramento": null
     },
     {
+      "ticker": "PRIMO FII",
+      "nome_fundo": "PRIMO FII",
+      "setor": "FII (não-curado)",
+      "cnpj_emissor": "70226061000157",
+      "numero_processo": "SRE/3817/2026",
+      "numero_registro": "28837",
+      "tipo_oferta": "PRIMARIA",
+      "rito": "CVM 160 — Automático",
+      "modalidade": "OPD Aut Profissional - sem bookbuilding",
+      "lider": "PLANNER CORRETORA DE VALORES S.A.",
+      "ofertante": "PRIMO FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
+      "data_protocolo": "2026-11-26",
+      "data_registro": "2026-11-26",
+      "data_inicio": "2026-11-26",
+      "data_encerramento": "2026-12-01",
+      "ultimo_comunicado": "Oferta Encerrada",
+      "data_comunicado": "",
+      "status": "Encerrada",
+      "emissao": 1,
+      "serie": "",
+      "tipo_ativo": "Cotas de FII",
+      "tipo_fundo": "",
+      "preco_unitario": 100.0,
+      "quantidade_total": 170000.0,
+      "valor_total": 17000000.0,
+      "valor_captado": 16560000.0,
+      "oferta_inicial": true,
+      "publico_alvo": "Profissional",
+      "regime_distribuicao": "Melhores Esforços",
+      "bookbuilding": false,
+      "incentivado": false,
+      "sustentavel": false,
+      "gestor": "GENESIS CAPITAL GESTORA DE RECURSOS LTDA",
+      "administrador": "PLANNER CORRETORA DE VALORES S.A.",
+      "destinacao_recursos": "Os recursos captados por meio da Oferta, observados os objetivos e a política de investimento da Classe previstos no Regulamento, serão destinados à aplicação pela Classe, de forma ativa e discricionária pela Gestora, em Ativos-Alvo.",
+      "fonte_csv": "res_160",
+      "subscritores": {
+        "Fundos de Investimento": {
+          "n_investidores": 3,
+          "qtd_cotas": 165600.0,
+          "valor_r": 16560000.0
+        }
+      },
+      "fnet_inicio": null,
+      "fnet_encerramento": null
+    },
+    {
+      "ticker": "STIVALE FII",
+      "nome_fundo": "STIVALE FII",
+      "setor": "FII (não-curado)",
+      "cnpj_emissor": "70112554000166",
+      "numero_processo": "SRE/3816/2026",
+      "numero_registro": "28838",
+      "tipo_oferta": "PRIMARIA",
+      "rito": "CVM 160 — Automático",
+      "modalidade": "OPD Aut Profissional - sem bookbuilding",
+      "lider": "PLANNER CORRETORA DE VALORES S.A.",
+      "ofertante": "STIVALE FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
+      "data_protocolo": "2026-11-26",
+      "data_registro": "2026-11-26",
+      "data_inicio": "2026-11-26",
+      "data_encerramento": "2026-12-01",
+      "ultimo_comunicado": "Oferta Encerrada",
+      "data_comunicado": "",
+      "status": "Encerrada",
+      "emissao": 1,
+      "serie": "",
+      "tipo_ativo": "Cotas de FII",
+      "tipo_fundo": "",
+      "preco_unitario": 100.0,
+      "quantidade_total": 4220000.0,
+      "valor_total": 422000000.0,
+      "valor_captado": 421290000.0,
+      "oferta_inicial": true,
+      "publico_alvo": "Profissional",
+      "regime_distribuicao": "Melhores Esforços",
+      "bookbuilding": false,
+      "incentivado": false,
+      "sustentavel": false,
+      "gestor": "GENESIS CAPITAL GESTORA DE RECURSOS LTDA",
+      "administrador": "PLANNER CORRETORA DE VALORES S.A.",
+      "destinacao_recursos": "Os recursos captados por meio da Oferta, observados os objetivos e a política de investimento da Classe previstos no Regulamento, serão destinados à aplicação pela Classe, de forma ativa e discricionária pela Gestora, em Ativos-Alvo.",
+      "fonte_csv": "res_160",
+      "subscritores": {
+        "Fundos de Investimento": {
+          "n_investidores": 3,
+          "qtd_cotas": 4212900.0,
+          "valor_r": 421290000.0
+        }
+      },
+      "fnet_inicio": null,
+      "fnet_encerramento": null
+    },
+    {
       "ticker": "0QWU11",
       "nome_fundo": "CAATIVA CACAU FUNDO DE INVESTIMENTO IMOBILIÁRIO - RL",
       "setor": "FII (não-curado)",
@@ -7562,6 +7779,58 @@
       "fnet_encerramento": null
     },
     {
+      "ticker": "GATT11",
+      "nome_fundo": "GATTI LOGÍSTICA FUNDO DE INVESTIMENTO IM",
+      "setor": "FII (não-curado)",
+      "cnpj_emissor": "69011838000187",
+      "numero_processo": "SRE/3380/2026",
+      "numero_registro": "28356",
+      "tipo_oferta": "PRIMARIA",
+      "rito": "CVM 160 — Automático",
+      "modalidade": "OPD Aut Público em Geral ou Qualificado - sem bookbuilding",
+      "lider": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
+      "ofertante": "GATTI LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+      "data_protocolo": "2026-10-16",
+      "data_registro": "2026-10-16",
+      "data_inicio": "2026-10-16",
+      "data_encerramento": "2026-12-02",
+      "ultimo_comunicado": "Oferta Encerrada",
+      "data_comunicado": "",
+      "status": "Encerrada",
+      "emissao": 1,
+      "serie": "",
+      "tipo_ativo": "Cotas de FII",
+      "tipo_fundo": "",
+      "preco_unitario": 100.0,
+      "quantidade_total": 5500000.0,
+      "valor_total": 550000000.0,
+      "valor_captado": 550000000.0,
+      "oferta_inicial": true,
+      "publico_alvo": "Qualificado",
+      "regime_distribuicao": "Melhores Esforços",
+      "bookbuilding": false,
+      "incentivado": false,
+      "sustentavel": false,
+      "gestor": "AF INVEST REAL ESTATE ADMINISTRAÇÃO DE RECURSOS LTDA",
+      "administrador": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
+      "destinacao_recursos": "Observada a política de investimentos da Classe prevista no Quadro 11 do Anexo I ao Regulamento e os limites de concentração previstos na regulamentação da CVM, os recursos da Oferta serão aplicados pela Administradora, conforme recomendação da Gestora e com o auxílio do Consultor Imobiliário, de forma ativa e discricionária, da forma prevista no Prospecto.",
+      "fonte_csv": "res_160",
+      "subscritores": {
+        "Pessoa Física / Natural": {
+          "n_investidores": 127,
+          "qtd_cotas": 5051435.0,
+          "valor_r": 505143500.0
+        },
+        "Demais Pessoa Jurídica": {
+          "n_investidores": 4,
+          "qtd_cotas": 448565.0,
+          "valor_r": 44856500.0
+        }
+      },
+      "fnet_inicio": null,
+      "fnet_encerramento": null
+    },
+    {
       "ticker": "ITAÚBA FIAGRO RESPONSABILIDADE",
       "nome_fundo": "ITAÚBA FIAGRO RESPONSABILIDADE LIMITADA",
       "setor": "FI-Agro (não-curado)",
@@ -7830,7 +8099,7 @@
       }
     },
     {
-      "ticker": "FII ONDA",
+      "ticker": "0TQN11",
       "nome_fundo": "FII ONDA",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "69445142000169",
@@ -7976,7 +8245,7 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "FII TERRA NOVA",
+      "ticker": "0TIA11",
       "nome_fundo": "FII TERRA NOVA",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "69131160000176",
@@ -17598,8 +17867,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 2371 - S",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2371 - S2 SMARTSAVE REAL ESTATE FII",
+      "ticker": "S2 SMARTSAVE REAL ESTATE FII",
+      "nome_fundo": "S2 SMARTSAVE REAL ESTATE FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "64636299000158",
       "numero_processo": "SRE/1388/2026",
@@ -18138,8 +18407,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3739 - G",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3739 - GERIR FII RL",
+      "ticker": "GERIR FII",
+      "nome_fundo": "GERIR FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "66286953000176",
       "numero_processo": "SRE/1279/2026",
@@ -18767,7 +19036,7 @@
     },
     {
       "ticker": "GSFI11",
-      "nome_fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII RESPONSABILIDADE LI",
+      "nome_fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "11769604000113",
       "numero_processo": "SRE/1176/2026",
@@ -20600,8 +20869,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3448 - C",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3448 - CLEAR FII",
+      "ticker": "CLEAR FII",
+      "nome_fundo": "CLEAR FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "65788132000175",
       "numero_processo": "SRE/0897/2026",
@@ -27339,7 +27608,7 @@
       "destinacao_recursos": "Preponderantemente a aquisição de empreendimentos imobiliários (nos termos descritos no Anexo ao regulamento), bem como, outros títulos e valores mobiliários, conforme definições e limites descritos no Anexo ao regulamento.",
       "fonte_csv": "res_160",
       "subscritores": {},
-      "_status_inferido": "registro 2025-12-19 + paga proventos ha 347d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2025-12-19 + paga proventos ha 348d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -42498,8 +42767,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3572 - N",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3572 - NPP FII RL",
+      "ticker": "NPP FII",
+      "nome_fundo": "NPP FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "27882272000119",
       "numero_processo": "SRE/2034/2025",
@@ -43922,8 +44191,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3570 - N",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3570 - NOVO CAMPO FII RL",
+      "ticker": "NOVO CAMPO FII",
+      "nome_fundo": "NOVO CAMPO FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "43790197000112",
       "numero_processo": "SRE/1626/2025",
@@ -43964,7 +44233,7 @@
     },
     {
       "ticker": "0EL011",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3602 - CARFAN FII RESP LIMITADA",
+      "nome_fundo": "CARFAN FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "48904259000193",
       "numero_processo": "SRE/1627/2025",
@@ -45547,7 +45816,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2025-05-12 + paga proventos ha 379d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2025-05-12 + paga proventos ha 380d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -51030,7 +51299,7 @@
     },
     {
       "ticker": "0EL211",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3470 - MENESCAL FII RL",
+      "nome_fundo": "MENESCAL FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "48978797000122",
       "numero_processo": "SRE/0002/2025",
@@ -51787,8 +52056,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3570 - N",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3570 - NOVO CAMPO FII RL",
+      "ticker": "NOVO CAMPO FII",
+      "nome_fundo": "NOVO CAMPO FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "43790197000112",
       "numero_processo": "SRE/4020/2024",
@@ -51829,7 +52098,7 @@
     },
     {
       "ticker": "0EL111",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3468 - FRATIX FII RP LM",
+      "nome_fundo": "FRATIX FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "48978731000132",
       "numero_processo": "SRE/4022/2024",
@@ -51876,7 +52145,7 @@
     },
     {
       "ticker": "0EL011",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3602 - CARFAN FII RESP LIMITADA",
+      "nome_fundo": "CARFAN FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "48904259000193",
       "numero_processo": "SRE/4021/2024",
@@ -52114,8 +52383,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3893 - A",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3893 - ALEGRIA FII RP LM",
+      "ticker": "ALEGRIA FII DE RESPONSABILIDAD",
+      "nome_fundo": "ALEGRIA FII DE RESPONSABILIDADE ILIMITADA",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "56028598000181",
       "numero_processo": "SRE/3989/2024",
@@ -52989,7 +53258,7 @@
     },
     {
       "ticker": "0SUB11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3464 - LAGUNA FII",
+      "nome_fundo": "LAGUNA FII - FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "43671250000166",
       "numero_processo": "SRE/3787/2024",
@@ -53201,8 +53470,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3478 - L",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3478 - LUMINI FII",
+      "ticker": "LUMINI FII",
+      "nome_fundo": "LUMINI FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "58054129000162",
       "numero_processo": "SRE/3763/2024",
@@ -59200,8 +59469,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: 51463 - SUNXITT FII ",
-      "nome_fundo": "CARTEIRA: 51463 - SUNXITT FII RESP LTDA",
+      "ticker": "SUNXITT FII DE",
+      "nome_fundo": "SUNXITT FII DE",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "55969466000191",
       "numero_processo": "SRE/2329/2024",
@@ -61316,7 +61585,7 @@
     },
     {
       "ticker": "0DLA11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 0407 - INSTANT RENDA URBANA",
+      "nome_fundo": "INSTANT RENDA URBANA FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "42031201000104",
       "numero_processo": "SRE/1737/2024",
@@ -61363,7 +61632,7 @@
     },
     {
       "ticker": "0IH511",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2687 - SUNNY FII",
+      "nome_fundo": "SUNNY INVESTIMENTOS FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "54045925000188",
       "numero_processo": "SRE/1735/2024",
@@ -62328,7 +62597,7 @@
     },
     {
       "ticker": "0SUB11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3464 - LAGUNA FII",
+      "nome_fundo": "LAGUNA FII - FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "43671250000166",
       "numero_processo": "SRE/1502/2024",
@@ -66255,7 +66524,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2024-03-08 + paga proventos ha 988d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2024-03-08 + paga proventos ha 989d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -66703,8 +66972,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: 44773 - FII ARAGUAIA",
-      "nome_fundo": "CARTEIRA: 44773 - FII ARAGUAIA",
+      "ticker": "ARAGUAIA FII",
+      "nome_fundo": "ARAGUAIA FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "42517145000104",
       "numero_processo": "SRE/0558/2024",
@@ -68285,8 +68554,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: 44773 - FII ARAGUAIA",
-      "nome_fundo": "CARTEIRA: 44773 - FII ARAGUAIA",
+      "ticker": "ARAGUAIA FII",
+      "nome_fundo": "ARAGUAIA FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "42517145000104",
       "numero_processo": "SRE/0323/2024",
@@ -68697,7 +68966,7 @@
     },
     {
       "ticker": "GSFI11",
-      "nome_fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII RESPONSABILIDADE LI",
+      "nome_fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "11769604000113",
       "numero_processo": "SRE/0256/2024",
@@ -79569,7 +79838,7 @@
     },
     {
       "ticker": "0FCJ11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2422 - FII ARANDU AUCTION OPPORTUNITIE",
+      "nome_fundo": "ARANDU AUCTION OPPORTUNITIES FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "50375550000163",
       "numero_processo": "SRE/1149/2023",
@@ -80097,7 +80366,7 @@
     },
     {
       "ticker": "0FCJ11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2422 - FII ARANDU AUCTION OPPORTUNITIE",
+      "nome_fundo": "ARANDU AUCTION OPPORTUNITIES FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "50375550000163",
       "numero_processo": "SRE/1040/2023",
@@ -80184,8 +80453,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 4482 - A",
-      "nome_fundo": "CARTEIRA: FII PLANNER 4482 - AGILE INVESTE DESENVOLVIMENTO F",
+      "ticker": "AGILE INVESTE DESENVOLVIMENTO ",
+      "nome_fundo": "AGILE INVESTE DESENVOLVIMENTO FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "49640601000158",
       "numero_processo": "SRE/1012/2023",
@@ -84232,7 +84501,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2022-08-15 + paga proventos ha 1564d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2022-08-15 + paga proventos ha 1565d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -85967,7 +86236,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2021-06-07 + paga proventos ha 1991d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2021-06-07 + paga proventos ha 1992d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -91103,7 +91372,7 @@
     },
     {
       "ticker": "TAGI11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2481 - FII OAR",
+      "nome_fundo": "OAR - FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "12811222000173",
       "numero_processo": "",
@@ -91807,8 +92076,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3731 - I",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3731 - IRON CAPITAL REAL ESTATE I FII",
+      "ticker": "IRON CAPITAL REAL ESTATE I - F",
+      "nome_fundo": "IRON CAPITAL REAL ESTATE I - FII DE",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "24976492000113",
       "numero_processo": "",
@@ -92018,7 +92287,7 @@
     },
     {
       "ticker": "00MM11",
-      "nome_fundo": "BRAZIL PROPERTIES FII",
+      "nome_fundo": "BRAZIL PROPERTIES INVEST FII RESPONSABILIDADE LIMITADA",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "22081808000183",
       "numero_processo": "",
@@ -92137,8 +92406,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "JTPR11",
-      "nome_fundo": "JT PREV FUNDO DE INVESTIMENTO IMOBILIÁRIO D. HAB",
+      "ticker": "JT PREV FII D. HAB",
+      "nome_fundo": "JT PREV FII D. HAB",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "23876086000116",
       "numero_processo": "",
@@ -92591,8 +92860,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 2553 - L",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2553 - LABINA MULTI ATIVOS FII RL",
+      "ticker": "LABINA MULTI ATIVOS IMOBILIÁRI",
+      "nome_fundo": "LABINA MULTI ATIVOS IMOBILIÁRIOS - FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "17374696000119",
       "numero_processo": "",
@@ -92632,7 +92901,7 @@
     },
     {
       "ticker": "0DLW11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2405 - SABUGAL FII",
+      "nome_fundo": "SABUGAL FUNDO DE INVESTIMENTO IMOBILIARIO",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "28267530000110",
       "numero_processo": "",
@@ -92996,8 +93265,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: 40786 - AB CAPITAL F",
-      "nome_fundo": "CARTEIRA: 40786 - AB CAPITAL FII",
+      "ticker": "AB CAPITAL FII",
+      "nome_fundo": "AB CAPITAL FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "19213231000101",
       "numero_processo": "",
@@ -95019,7 +95288,7 @@
     },
     {
       "ticker": "GSFI11",
-      "nome_fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII RESPONSABILIDADE LI",
+      "nome_fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "11769604000113",
       "numero_processo": "",
@@ -95823,8 +96092,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: 40786 - AB CAPITAL F",
-      "nome_fundo": "CARTEIRA: 40786 - AB CAPITAL FII",
+      "ticker": "AB CAPITAL FII",
+      "nome_fundo": "AB CAPITAL FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "19213231000101",
       "numero_processo": "",
@@ -96623,7 +96892,7 @@
     },
     {
       "ticker": "GSFI11",
-      "nome_fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII RESPONSABILIDADE LI",
+      "nome_fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "11769604000113",
       "numero_processo": "",
@@ -97876,8 +98145,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3731 - I",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3731 - IRON CAPITAL REAL ESTATE I FII",
+      "ticker": "IRON CAPITAL REAL ESTATE I - F",
+      "nome_fundo": "IRON CAPITAL REAL ESTATE I - FII DE",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "24976492000113",
       "numero_processo": "",
@@ -98681,7 +98950,7 @@
     },
     {
       "ticker": "PRPY11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 0418 - PROPERTY INVEST FII",
+      "nome_fundo": "FII PROPERTY INVEST",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "09276964000131",
       "numero_processo": "",
@@ -101913,8 +102182,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 2467 - F",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2467 - FII JAPURA",
+      "ticker": "FII JAPURÁ",
+      "nome_fundo": "FII JAPURÁ",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "34509007000155",
       "numero_processo": "",
@@ -105820,8 +106089,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 2461 - F",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2461 - FBV KEYDEV FII",
+      "ticker": "FBV KEYDEV FII",
+      "nome_fundo": "FBV KEYDEV FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "37295952000190",
       "numero_processo": "",
@@ -105865,8 +106134,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 2461 - F",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2461 - FBV KEYDEV FII",
+      "ticker": "FBV KEYDEV FII",
+      "nome_fundo": "FBV KEYDEV FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "37295952000190",
       "numero_processo": "",
@@ -109377,8 +109646,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: 40786 - AB CAPITAL F",
-      "nome_fundo": "CARTEIRA: 40786 - AB CAPITAL FII",
+      "ticker": "AB CAPITAL FII",
+      "nome_fundo": "AB CAPITAL FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "19213231000101",
       "numero_processo": "",
@@ -115373,8 +115642,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: 40422 - FII PRAIA DO",
-      "nome_fundo": "CARTEIRA: 40422 - FII PRAIA DO CASTELO",
+      "ticker": "PRAIA DO CASTELO FII",
+      "nome_fundo": "PRAIA DO CASTELO FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "24514406000150",
       "numero_processo": "",
@@ -118455,7 +118724,7 @@
     },
     {
       "ticker": "0DLA11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 0407 - INSTANT RENDA URBANA",
+      "nome_fundo": "INSTANT RENDA URBANA FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "42031201000104",
       "numero_processo": "",
@@ -121162,7 +121431,7 @@
     },
     {
       "ticker": "0DL611",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2400 - LOG IND FII",
+      "nome_fundo": "LOG IND FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "40837664000124",
       "numero_processo": "",
@@ -121801,7 +122070,7 @@
     },
     {
       "ticker": "0SUB11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3464 - LAGUNA FII",
+      "nome_fundo": "LAGUNA FII - FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "43671250000166",
       "numero_processo": "",
@@ -123512,7 +123781,7 @@
     },
     {
       "ticker": "0DLD11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2837 - MEIRINGEN FII",
+      "nome_fundo": "MEIRINGEN FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "43101312000102",
       "numero_processo": "",
@@ -125671,8 +125940,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3731 - I",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3731 - IRON CAPITAL REAL ESTATE I FII",
+      "ticker": "IRON CAPITAL REAL ESTATE I - F",
+      "nome_fundo": "IRON CAPITAL REAL ESTATE I - FII DE",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "24976492000113",
       "numero_processo": "",
@@ -127819,8 +128088,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "09FR11",
-      "nome_fundo": "FUNDO DE INVESTIMENTO IMOBILIÁRIO COLATERAL",
+      "ticker": "FII COLATERAL",
+      "nome_fundo": "FII COLATERAL",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "27368863000172",
       "numero_processo": "",
@@ -128104,8 +128373,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 4515 - A",
-      "nome_fundo": "CARTEIRA: FII PLANNER 4515 - ANGRA FII",
+      "ticker": "ANGRA FII",
+      "nome_fundo": "ANGRA FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "41969537000141",
       "numero_processo": "",
@@ -128144,8 +128413,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "BRTY11",
-      "nome_fundo": "OSASCO PROPERTIES FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
+      "ticker": "OSASCO PROPERTIES FII - FII",
+      "nome_fundo": "OSASCO PROPERTIES FII - FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "13000836000138",
       "numero_processo": "",
@@ -130556,8 +130825,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 2461 - F",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2461 - FBV KEYDEV FII",
+      "ticker": "FBV KEYDEV FII",
+      "nome_fundo": "FBV KEYDEV FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "37295952000190",
       "numero_processo": "",
@@ -130601,8 +130870,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 2461 - F",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2461 - FBV KEYDEV FII",
+      "ticker": "FBV KEYDEV FII",
+      "nome_fundo": "FBV KEYDEV FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "37295952000190",
       "numero_processo": "",
@@ -130736,8 +131005,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "0EPD11",
-      "nome_fundo": "REAL STATE TRANCOSO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+      "ticker": "REAL STATE TRANCOSO FII",
+      "nome_fundo": "REAL STATE TRANCOSO FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "43565147000131",
       "numero_processo": "",
@@ -131633,8 +131902,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3570 - N",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3570 - NOVO CAMPO FII RL",
+      "ticker": "NOVO CAMPO FII",
+      "nome_fundo": "NOVO CAMPO FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "43790197000112",
       "numero_processo": "",
@@ -132738,7 +133007,7 @@
     },
     {
       "ticker": "0E0S11",
-      "nome_fundo": "CARTEIRA: FII PLANNER 2412 - PEDRA ALTA FII",
+      "nome_fundo": "PEDRA ALTA FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "46965606000162",
       "numero_processo": "",
@@ -133364,7 +133633,7 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "0EBW11",
+      "ticker": "BRAY REAL ESTATE FUNDO DE INVE",
       "nome_fundo": "BRAY REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIARIO",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "42516999000176",
@@ -134399,7 +134668,7 @@
     },
     {
       "ticker": "0EL011",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3602 - CARFAN FII RESP LIMITADA",
+      "nome_fundo": "CARFAN FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "48904259000193",
       "numero_processo": "",
@@ -134581,7 +134850,7 @@
     },
     {
       "ticker": "0EL211",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3470 - MENESCAL FII RL",
+      "nome_fundo": "MENESCAL FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "48978797000122",
       "numero_processo": "",
@@ -134626,7 +134895,7 @@
     },
     {
       "ticker": "0EL111",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3468 - FRATIX FII RP LM",
+      "nome_fundo": "FRATIX FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "48978731000132",
       "numero_processo": "",
@@ -135585,7 +135854,7 @@
     },
     {
       "ticker": "GSFI11",
-      "nome_fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII RESPONSABILIDADE LI",
+      "nome_fundo": "GENERAL SHOPPING E OUTLETS DO BRASIL FII",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "11769604000113",
       "numero_processo": "SRE/2619/2024",
@@ -135666,8 +135935,8 @@
       "fnet_encerramento": null
     },
     {
-      "ticker": "CARTEIRA: FII PLANNER 3893 - A",
-      "nome_fundo": "CARTEIRA: FII PLANNER 3893 - ALEGRIA FII RP LM",
+      "ticker": "ALEGRIA FII DE RESPONSABILIDAD",
+      "nome_fundo": "ALEGRIA FII DE RESPONSABILIDADE ILIMITADA",
       "setor": "FII (não-curado)",
       "cnpj_emissor": "56028598000181",
       "numero_processo": "SRE/2217/2024",
