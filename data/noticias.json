@@ -1,7 +1,41 @@
 {
-  "atualizado_em": "14/12/2026 04:22",
+  "atualizado_em": "14/12/2026 17:59",
   "janela_dias": 30,
   "dividendos": [
+    {
+      "ticker": "AJFI11",
+      "nome_fundo": "Aj Malls FII",
+      "setor": "Shoppings",
+      "data_anuncio": "2026-12-14T13:33:00",
+      "data_com": "2026-12-14",
+      "data_pagamento": "2026-12-21",
+      "valor": 0.057,
+      "valor_anterior": 0.062,
+      "variacao_pct": -0.08064516129032251,
+      "periodo_referencia": "11/2026",
+      "isento_ir": true,
+      "tipo_provento": "Rendimento",
+      "fnet_id": 1410438,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1410438"
+    },
+    {
+      "ticker": "AFHI11",
+      "nome_fundo": "Af Invest Cri FII Recebíveis Imobiliários",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-14T09:12:00",
+      "data_com": "2026-12-14",
+      "data_pagamento": "2026-12-21",
+      "valor": 0.97,
+      "valor_anterior": 0.97,
+      "variacao_pct": 0.0,
+      "periodo_referencia": "Novembro-2026",
+      "isento_ir": true,
+      "tipo_provento": "Rendimento",
+      "fnet_id": 1409581,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1409581"
+    },
     {
       "ticker": "TOPP11",
       "nome_fundo": "Rbr Top Offices FII",
