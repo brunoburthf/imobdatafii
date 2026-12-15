@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12T05:58:32",
+  "atualizado_em": "2026-12-15T10:10:49",
   "setor": "Tijolo Multissetorial",
   "rotulo": "Renda Urbana",
   "fontes": {
@@ -8,12 +8,12 @@
     "ltv_historico": "LTV mensal por fundo ponderado pelo peso IFIX (pesos_ifix_historico, forward-fill). Constituentes atuais tracados pra tras.",
     "vacancia_historico": "Vacancia fisica por imovel (CVM informe trimestral, Percentual_Vacancia) ponderada por area dentro do fundo e pelo peso IFIX entre fundos (current-constituents)."
   },
-  "data_ref_ltv": "2026-10-01",
+  "data_ref_ltv": "2026-11-01",
   "agregado": {
     "vacancia_media": 0.020235,
     "vacancia_ponderada_ifix": 0.026284,
-    "ltv_ponderado_valor": 0.266533,
-    "ltv_ponderado_ifix": 0.099551,
+    "ltv_ponderado_valor": 0.268492,
+    "ltv_ponderado_ifix": 0.143931,
     "n_fundos": 11
   },
   "fundos": [
@@ -64,10 +64,10 @@
       "retorno_12m": 0.118568,
       "vacancia": 0.118825,
       "n_imoveis": 20,
-      "ltv": 0.318434,
+      "ltv": 0.31825,
       "divida_aquisicao": 31632000.0,
       "divida_securitizacao": 343238230.6,
-      "valor_imoveis": 1177228821.98
+      "valor_imoveis": 1177912316.01
     },
     {
       "ticker": "TVRI11",
@@ -77,10 +77,10 @@
       "retorno_12m": 0.141659,
       "vacancia": null,
       "n_imoveis": 0,
-      "ltv": 0.004664,
-      "divida_aquisicao": 7500476.25,
+      "ltv": 0.004282,
+      "divida_aquisicao": 6167939.65,
       "divida_securitizacao": 0.0,
-      "valor_imoveis": 1608266105.24
+      "valor_imoveis": 1440383442.15
     },
     {
       "ticker": "RBVA11",
@@ -119,7 +119,7 @@
       "ltv": 0.0,
       "divida_aquisicao": 0.0,
       "divida_securitizacao": 0.0,
-      "valor_imoveis": 402655017.0
+      "valor_imoveis": 400770617.0
     },
     {
       "ticker": "RZAT11",
@@ -578,9 +578,15 @@
     },
     {
       "mes": "2026-10",
-      "ltv_ifix": 0.099551,
-      "ltv_simples": 0.084284,
+      "ltv_ifix": 0.099531,
+      "ltv_simples": 0.084263,
       "n_fundos": 9
+    },
+    {
+      "mes": "2026-11",
+      "ltv_ifix": 0.143931,
+      "ltv_simples": 0.080633,
+      "n_fundos": 4
     }
   ],
   "vacancia_historico_ifix": [
