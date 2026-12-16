@@ -1,7 +1,24 @@
 {
-  "atualizado_em": "16/12/2026 06:30",
+  "atualizado_em": "16/12/2026 13:45",
   "janela_dias": 30,
   "dividendos": [
+    {
+      "ticker": "FTCA11",
+      "nome_fundo": "FTCA11",
+      "setor": "FI-Agro",
+      "data_anuncio": "2026-12-16T09:06:00",
+      "data_com": "2026-12-16",
+      "data_pagamento": "2026-12-23",
+      "valor": 0.08,
+      "valor_anterior": 0.067,
+      "variacao_pct": 0.19402985074626855,
+      "periodo_referencia": "Novembro-2026",
+      "isento_ir": true,
+      "tipo_provento": "Rendimento",
+      "fnet_id": 1414064,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414064"
+    },
     {
       "ticker": "KOPA11",
       "nome_fundo": "KOPA11",
