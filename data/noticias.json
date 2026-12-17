@@ -1,7 +1,24 @@
 {
-  "atualizado_em": "17/12/2026 08:51",
+  "atualizado_em": "17/12/2026 18:21",
   "janela_dias": 30,
   "dividendos": [
+    {
+      "ticker": "BTAL11",
+      "nome_fundo": "BTAL11",
+      "setor": "FI-Agro",
+      "data_anuncio": "2026-12-17T09:32:00",
+      "data_com": "2026-12-17",
+      "data_pagamento": "2026-12-28",
+      "valor": 1.0,
+      "valor_anterior": 1.0,
+      "variacao_pct": 0.0,
+      "periodo_referencia": "Novembro-2026",
+      "isento_ir": true,
+      "tipo_provento": "Rendimento",
+      "fnet_id": 1414818,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414818"
+    },
     {
       "ticker": "ALZR11",
       "nome_fundo": "Alianza Trust Renda Imobiliária FII",
@@ -3655,6 +3672,26 @@
     }
   ],
   "relatorios_gerenciais": [
+    {
+      "ticker": "RBVA11",
+      "nome_fundo": "Rio Bravo Renda Varejo FII",
+      "setor": "Tijolo Multissetorial",
+      "data_anuncio": "2026-12-17T08:50:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1414814,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414814"
+    },
+    {
+      "ticker": "IAAG11",
+      "nome_fundo": "IAAG11",
+      "setor": "FI-Agro",
+      "data_anuncio": "2026-12-17T08:50:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1414813,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1414813"
+    },
     {
       "ticker": "KIVO11",
       "nome_fundo": "Kilima Volkano Recebíveis Imobiliários FII",
