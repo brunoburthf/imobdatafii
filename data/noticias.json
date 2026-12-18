@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "18/12/2026 08:45",
+  "atualizado_em": "18/12/2026 18:04",
   "janela_dias": 30,
   "dividendos": [
     {
@@ -2621,24 +2621,6 @@
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1388154"
     },
     {
-      "ticker": "SNFF11",
-      "nome_fundo": "Suno Fundo de FII",
-      "setor": "FOFs/Hedge Funds",
-      "data_anuncio": "2026-11-18T00:00:00",
-      "data_com": "2026-11-18",
-      "data_pagamento": "2026-11-27",
-      "valor": 3.023658126,
-      "valor_anterior": null,
-      "variacao_pct": null,
-      "periodo_referencia": "",
-      "isento_ir": true,
-      "tipo_provento": "Amortização",
-      "fnet_id": null,
-      "fnet_versao": null,
-      "url_fnet": null,
-      "fonte_dado": "proventos"
-    },
-    {
       "ticker": "KISU11",
       "nome_fundo": "Kilima Fundo de Investimento em Cotas de FII Suno 30",
       "setor": "FOFs/Hedge Funds",
@@ -2655,9 +2637,38 @@
       "fnet_versao": null,
       "url_fnet": null,
       "fonte_dado": "proventos"
+    },
+    {
+      "ticker": "SNFF11",
+      "nome_fundo": "Suno Fundo de FII",
+      "setor": "FOFs/Hedge Funds",
+      "data_anuncio": "2026-11-18T00:00:00",
+      "data_com": "2026-11-18",
+      "data_pagamento": "2026-11-27",
+      "valor": 3.023658126,
+      "valor_anterior": null,
+      "variacao_pct": null,
+      "periodo_referencia": "",
+      "isento_ir": true,
+      "tipo_provento": "Amortização",
+      "fnet_id": null,
+      "fnet_versao": null,
+      "url_fnet": null,
+      "fonte_dado": "proventos"
     }
   ],
   "fatos_relevantes": [
+    {
+      "ticker": "SNCI11",
+      "nome_fundo": "Suno Recebíveis Imobiliários FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-18T09:51:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1415562,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1415562"
+    },
     {
       "ticker": "HGRU11",
       "nome_fundo": "Pátria Renda Urbana FII",
