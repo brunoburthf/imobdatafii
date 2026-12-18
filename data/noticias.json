@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "17/12/2026 18:21",
+  "atualizado_em": "18/12/2026 08:45",
   "janela_dias": 30,
   "dividendos": [
     {
@@ -2624,106 +2624,73 @@
       "ticker": "SNFF11",
       "nome_fundo": "Suno Fundo de FII",
       "setor": "FOFs/Hedge Funds",
-      "data_anuncio": "2026-11-17T19:39:00",
+      "data_anuncio": "2026-11-18T00:00:00",
       "data_com": "2026-11-18",
       "data_pagamento": "2026-11-27",
       "valor": 3.023658126,
       "valor_anterior": null,
       "variacao_pct": null,
-      "periodo_referencia": "Novembro-2026",
-      "isento_ir": false,
+      "periodo_referencia": "",
+      "isento_ir": true,
       "tipo_provento": "Amortização",
-      "fnet_id": 1388079,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1388079"
+      "fnet_id": null,
+      "fnet_versao": null,
+      "url_fnet": null,
+      "fonte_dado": "proventos"
     },
     {
       "ticker": "KISU11",
       "nome_fundo": "Kilima Fundo de Investimento em Cotas de FII Suno 30",
       "setor": "FOFs/Hedge Funds",
-      "data_anuncio": "2026-11-17T19:37:00",
+      "data_anuncio": "2026-11-18T00:00:00",
       "data_com": "2026-11-18",
       "data_pagamento": "2026-11-27",
       "valor": 0.308363541,
       "valor_anterior": null,
       "variacao_pct": null,
-      "periodo_referencia": "Novembro-2026",
-      "isento_ir": false,
+      "periodo_referencia": "",
+      "isento_ir": true,
       "tipo_provento": "Amortização",
-      "fnet_id": 1388077,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1388077"
-    },
-    {
-      "ticker": "XPML11",
-      "nome_fundo": "Xp Malls FII",
-      "setor": "Shoppings",
-      "data_anuncio": "2026-11-17T17:35:00",
-      "data_com": "2026-11-17",
-      "data_pagamento": "2026-11-25",
-      "valor": 0.8,
-      "valor_anterior": 0.92,
-      "variacao_pct": -0.13043478260869568,
-      "periodo_referencia": "10/2026",
-      "isento_ir": true,
-      "tipo_provento": "Rendimento",
-      "fnet_id": 1387873,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1387873"
-    },
-    {
-      "ticker": "MCRE11",
-      "nome_fundo": "Mauá Capital Real Estate FII",
-      "setor": "FOFs/Hedge Funds",
-      "data_anuncio": "2026-11-17T17:23:00",
-      "data_com": "2026-11-17",
-      "data_pagamento": "2026-11-25",
-      "valor": 0.1,
-      "valor_anterior": 0.1,
-      "variacao_pct": 0.0,
-      "periodo_referencia": "Outubro-2026",
-      "isento_ir": true,
-      "tipo_provento": "Rendimento",
-      "fnet_id": 1387856,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1387856"
-    },
-    {
-      "ticker": "ALZR11",
-      "nome_fundo": "Alianza Trust Renda Imobiliária FII",
-      "setor": "Tijolo Multissetorial",
-      "data_anuncio": "2026-11-17T16:31:00",
-      "data_com": "2026-11-17",
-      "data_pagamento": "2026-11-25",
-      "valor": 0.085,
-      "valor_anterior": 0.084,
-      "variacao_pct": 0.011904761904761862,
-      "periodo_referencia": "Outubro-2026",
-      "isento_ir": true,
-      "tipo_provento": "Rendimento",
-      "fnet_id": 1387797,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1387797"
-    },
-    {
-      "ticker": "BPML11",
-      "nome_fundo": "BTG Pactual Shoppings FII",
-      "setor": "Shoppings",
-      "data_anuncio": "2026-11-17T16:31:00",
-      "data_com": "2026-11-17",
-      "data_pagamento": "2026-11-25",
-      "valor": 0.92,
-      "valor_anterior": 0.92,
-      "variacao_pct": 0.0,
-      "periodo_referencia": "Setembro-2026",
-      "isento_ir": true,
-      "tipo_provento": "Rendimento",
-      "fnet_id": 1387793,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1387793"
+      "fnet_id": null,
+      "fnet_versao": null,
+      "url_fnet": null,
+      "fonte_dado": "proventos"
     }
   ],
   "fatos_relevantes": [
+    {
+      "ticker": "HGRU11",
+      "nome_fundo": "Pátria Renda Urbana FII",
+      "setor": "Tijolo Multissetorial",
+      "data_anuncio": "2026-12-17T18:51:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1415266,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1415266"
+    },
+    {
+      "ticker": "HGLG11",
+      "nome_fundo": "Pátria Log FII",
+      "setor": "Logística",
+      "data_anuncio": "2026-12-17T18:49:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1415264,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1415264"
+    },
+    {
+      "ticker": "BRCO11",
+      "nome_fundo": "Bresco Logística FII",
+      "setor": "Logística",
+      "data_anuncio": "2026-12-17T18:09:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1415205,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1415205"
+    },
     {
       "ticker": "ALZR11",
       "nome_fundo": "Alianza Trust Renda Imobiliária FII",
@@ -3647,31 +3614,39 @@
       "fnet_id": 1388678,
       "fnet_versao": 2,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1388678"
-    },
-    {
-      "ticker": "SNFF11",
-      "nome_fundo": "Suno Fundo de FII",
-      "setor": "FOFs/Hedge Funds",
-      "data_anuncio": "2026-11-17T22:29:00",
-      "categoria": "Fato Relevante",
-      "especie": null,
-      "fnet_id": 1388145,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1388145"
-    },
-    {
-      "ticker": "TVRI11",
-      "nome_fundo": "Tivio Renda Imobiliária FII",
-      "setor": "Tijolo Multissetorial",
-      "data_anuncio": "2026-11-17T18:37:00",
-      "categoria": "Fato Relevante",
-      "especie": null,
-      "fnet_id": 1387957,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1387957"
     }
   ],
   "relatorios_gerenciais": [
+    {
+      "ticker": "DEVA11",
+      "nome_fundo": "Devant Recebíveis Imobiliários FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-17T18:52:00",
+      "data_referencia": "31/10/2026",
+      "fnet_id": 1415267,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1415267"
+    },
+    {
+      "ticker": "GRWA11",
+      "nome_fundo": "GRWA11",
+      "setor": "FI-Agro",
+      "data_anuncio": "2026-12-17T18:27:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1415239,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1415239"
+    },
+    {
+      "ticker": "HFOF11",
+      "nome_fundo": "Hedge Top Fofii 3 FII",
+      "setor": "FOFs/Hedge Funds",
+      "data_anuncio": "2026-12-17T18:24:00",
+      "data_referencia": "17/12/2026",
+      "fnet_id": 1415237,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1415237"
+    },
     {
       "ticker": "RBVA11",
       "nome_fundo": "Rio Bravo Renda Varejo FII",
@@ -4971,16 +4946,6 @@
       "fnet_id": 1388523,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1388523"
-    },
-    {
-      "ticker": "ALZR11",
-      "nome_fundo": "Alianza Trust Renda Imobiliária FII",
-      "setor": "Tijolo Multissetorial",
-      "data_anuncio": "2026-11-17T20:51:00",
-      "data_referencia": "30/10/2026",
-      "fnet_id": 1388132,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1388132"
     }
   ]
 }
