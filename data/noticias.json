@@ -1,7 +1,24 @@
 {
-  "atualizado_em": "19/12/2026 17:35",
+  "atualizado_em": "20/12/2026 08:44",
   "janela_dias": 30,
   "dividendos": [
+    {
+      "ticker": "BTRA11",
+      "nome_fundo": "BTRA11",
+      "setor": "FI-Agro",
+      "data_anuncio": "2026-12-19T16:31:00",
+      "data_com": "2026-12-21",
+      "data_pagamento": "2026-12-30",
+      "valor": 1.0,
+      "valor_anterior": 1.0,
+      "variacao_pct": 0.0,
+      "periodo_referencia": "Novembro-2026",
+      "isento_ir": true,
+      "tipo_provento": "Rendimento",
+      "fnet_id": 1416694,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1416694"
+    },
     {
       "ticker": "BTAL11",
       "nome_fundo": "BTAL11",
@@ -2568,23 +2585,6 @@
       "fnet_id": 1389735,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1389735"
-    },
-    {
-      "ticker": "BTAL11",
-      "nome_fundo": "BTAL11",
-      "setor": "FI-Agro",
-      "data_anuncio": "2026-11-19T09:12:00",
-      "data_com": "2026-11-19",
-      "data_pagamento": "2026-11-27",
-      "valor": 1.0,
-      "valor_anterior": 1.0,
-      "variacao_pct": 0.0,
-      "periodo_referencia": "Outubro-2026",
-      "isento_ir": true,
-      "tipo_provento": "Rendimento",
-      "fnet_id": 1388908,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1388908"
     }
   ],
   "fatos_relevantes": [
@@ -3533,28 +3533,6 @@
       "fnet_id": 1390189,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1390189"
-    },
-    {
-      "ticker": "HGLG11",
-      "nome_fundo": "Pátria Log FII",
-      "setor": "Logística",
-      "data_anuncio": "2026-11-19T19:48:00",
-      "categoria": "Fato Relevante",
-      "especie": null,
-      "fnet_id": 1389612,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1389612"
-    },
-    {
-      "ticker": "RURA11",
-      "nome_fundo": "RURA11",
-      "setor": "FI-Agro",
-      "data_anuncio": "2026-11-19T09:33:00",
-      "categoria": "Comunicado ao Mercado",
-      "especie": null,
-      "fnet_id": 1388915,
-      "fnet_versao": 2,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1388915"
     }
   ],
   "relatorios_gerenciais": [
@@ -4847,86 +4825,6 @@
       "fnet_id": 1389864,
       "fnet_versao": 1,
       "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1389864"
-    },
-    {
-      "ticker": "BCRI11",
-      "nome_fundo": "Banestes Recebíveis Imobiliários FII",
-      "setor": "Crédito Imobiliário",
-      "data_anuncio": "2026-11-19T18:30:00",
-      "data_referencia": "31/10/2026",
-      "fnet_id": 1389426,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1389426"
-    },
-    {
-      "ticker": "CACR11",
-      "nome_fundo": "Cartesia Recebíveis Imobiliários FII",
-      "setor": "Crédito Imobiliário",
-      "data_anuncio": "2026-11-19T18:30:00",
-      "data_referencia": "31/10/2026",
-      "fnet_id": 1389425,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1389425"
-    },
-    {
-      "ticker": "MANA11",
-      "nome_fundo": "Manatí Capital Hedge Fund FII",
-      "setor": "FOFs/Hedge Funds",
-      "data_anuncio": "2026-11-19T18:30:00",
-      "data_referencia": "30/10/2026",
-      "fnet_id": 1389424,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1389424"
-    },
-    {
-      "ticker": "KNHF11",
-      "nome_fundo": "Kinea Hedge Fund FII",
-      "setor": "FOFs/Hedge Funds",
-      "data_anuncio": "2026-11-19T18:29:00",
-      "data_referencia": "30/10/2026",
-      "fnet_id": 1389421,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1389421"
-    },
-    {
-      "ticker": "BROF11",
-      "nome_fundo": "Brpr Corporate Offices FII",
-      "setor": "Escritórios",
-      "data_anuncio": "2026-11-19T18:23:00",
-      "data_referencia": "30/10/2026",
-      "fnet_id": 1389413,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1389413"
-    },
-    {
-      "ticker": "BRCO11",
-      "nome_fundo": "Bresco Logística FII",
-      "setor": "Logística",
-      "data_anuncio": "2026-11-19T18:04:00",
-      "data_referencia": "31/10/2026",
-      "fnet_id": 1389391,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1389391"
-    },
-    {
-      "ticker": "JSRE11",
-      "nome_fundo": "Js Real Estate Multigestão FII",
-      "setor": "Escritórios",
-      "data_anuncio": "2026-11-19T17:45:00",
-      "data_referencia": "30/10/2026",
-      "fnet_id": 1389277,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1389277"
-    },
-    {
-      "ticker": "IAAG11",
-      "nome_fundo": "IAAG11",
-      "setor": "FI-Agro",
-      "data_anuncio": "2026-11-19T16:09:00",
-      "data_referencia": "31/10/2026",
-      "fnet_id": 1389155,
-      "fnet_versao": 1,
-      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1389155"
     }
   ]
 }
