@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T17:45:58",
+  "atualizado_em": "2026-12-21T21:10:34",
   "setor": "Tijolo Multissetorial",
   "rotulo": "Renda Urbana",
   "fontes": {
@@ -12,8 +12,8 @@
   "agregado": {
     "vacancia_media": 0.020235,
     "vacancia_ponderada_ifix": 0.026284,
-    "ltv_ponderado_valor": 0.268492,
-    "ltv_ponderado_ifix": 0.143931,
+    "ltv_ponderado_valor": 0.268238,
+    "ltv_ponderado_ifix": 0.098714,
     "n_fundos": 11
   },
   "fundos": [
@@ -25,10 +25,10 @@
       "retorno_12m": 0.16249,
       "vacancia": 0.000908,
       "n_imoveis": 19,
-      "ltv": 0.063427,
+      "ltv": 0.063184,
       "divida_aquisicao": 0.0,
-      "divida_securitizacao": 266671669.38,
-      "valor_imoveis": 4204385962.36
+      "divida_securitizacao": 265671261.77,
+      "valor_imoveis": 4204744022.89
     },
     {
       "ticker": "HGRU11",
@@ -38,10 +38,10 @@
       "retorno_12m": 0.126265,
       "vacancia": 0.008122,
       "n_imoveis": 100,
-      "ltv": 0.093146,
+      "ltv": 0.093644,
       "divida_aquisicao": 77848876.57,
-      "divida_securitizacao": 196983512.89,
-      "valor_imoveis": 2950568819.95
+      "divida_securitizacao": 197906210.52,
+      "valor_imoveis": 2944717222.61
     },
     {
       "ticker": "TRXF11",
@@ -90,10 +90,10 @@
       "retorno_12m": 0.238683,
       "vacancia": 0.059707,
       "n_imoveis": 73,
-      "ltv": 0.115209,
+      "ltv": 0.113455,
       "divida_aquisicao": 1066755.86,
-      "divida_securitizacao": 198500835.3,
-      "valor_imoveis": 1732223092.5
+      "divida_securitizacao": 195385191.03,
+      "valor_imoveis": 1731547198.85
     },
     {
       "ticker": "GARE11",
@@ -103,9 +103,9 @@
       "retorno_12m": 0.043579,
       "vacancia": 0.0,
       "n_imoveis": 3,
-      "ltv": 0.102917,
+      "ltv": 0.093687,
       "divida_aquisicao": 0.0,
-      "divida_securitizacao": 44161759.91,
+      "divida_securitizacao": 40201016.53,
       "valor_imoveis": 429100000.0
     },
     {
@@ -155,10 +155,10 @@
       "retorno_12m": 0.12727,
       "vacancia": 0.014791,
       "n_imoveis": 12,
-      "ltv": 0.004085,
+      "ltv": 0.004082,
       "divida_aquisicao": 3469470.8,
       "divida_securitizacao": 0.0,
-      "valor_imoveis": 849290841.74
+      "valor_imoveis": 849991662.4
     }
   ],
   "ltv_historico_ifix": [
@@ -584,9 +584,9 @@
     },
     {
       "mes": "2026-11",
-      "ltv_ifix": 0.143931,
-      "ltv_simples": 0.080633,
-      "n_fundos": 4
+      "ltv_ifix": 0.098714,
+      "ltv_simples": 0.083029,
+      "n_fundos": 9
     }
   ],
   "vacancia_historico_ifix": [
