@@ -1,7 +1,24 @@
 {
-  "atualizado_em": "21/12/2026 09:38",
+  "atualizado_em": "21/12/2026 21:39",
   "janela_dias": 30,
   "dividendos": [
+    {
+      "ticker": "GZIT11",
+      "nome_fundo": "Gazit Malls FII",
+      "setor": "Shoppings",
+      "data_anuncio": "2026-12-21T16:30:00",
+      "data_com": "2026-12-21",
+      "data_pagamento": "2026-12-30",
+      "valor": 0.42,
+      "valor_anterior": 0.36,
+      "variacao_pct": 0.16666666666666674,
+      "periodo_referencia": "Novembro-2026",
+      "isento_ir": true,
+      "tipo_provento": "Rendimento",
+      "fnet_id": 1417774,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417774"
+    },
     {
       "ticker": "BTRA11",
       "nome_fundo": "BTRA11",
@@ -2589,6 +2606,61 @@
   ],
   "fatos_relevantes": [
     {
+      "ticker": "HGRE11",
+      "nome_fundo": "Pátria Escritórios FII",
+      "setor": "Escritórios",
+      "data_anuncio": "2026-12-21T18:25:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1418008,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1418008"
+    },
+    {
+      "ticker": "BRCO11",
+      "nome_fundo": "Bresco Logística FII",
+      "setor": "Logística",
+      "data_anuncio": "2026-12-21T18:13:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1417981,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417981"
+    },
+    {
+      "ticker": "IAAG11",
+      "nome_fundo": "IAAG11",
+      "setor": "FI-Agro",
+      "data_anuncio": "2026-12-21T17:29:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1417909,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417909"
+    },
+    {
+      "ticker": "OUJP11",
+      "nome_fundo": "Ourinvest Jpp FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-21T17:28:00",
+      "categoria": "Fato Relevante",
+      "especie": null,
+      "fnet_id": 1417859,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417859"
+    },
+    {
+      "ticker": "RBVA11",
+      "nome_fundo": "Rio Bravo Renda Varejo FII",
+      "setor": "Tijolo Multissetorial",
+      "data_anuncio": "2026-12-21T09:58:00",
+      "categoria": "Comunicado ao Mercado",
+      "especie": null,
+      "fnet_id": 1416818,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1416818"
+    },
+    {
       "ticker": "OUJP11",
       "nome_fundo": "Ourinvest Jpp FII",
       "setor": "Crédito Imobiliário",
@@ -3536,6 +3608,76 @@
     }
   ],
   "relatorios_gerenciais": [
+    {
+      "ticker": "DEVA11",
+      "nome_fundo": "Devant Recebíveis Imobiliários FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-21T18:24:00",
+      "data_referencia": "30/10/2026",
+      "fnet_id": 1418003,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1418003"
+    },
+    {
+      "ticker": "VRTM11",
+      "nome_fundo": "Fator Veritá Multiestratégia FII",
+      "setor": "FOFs/Hedge Funds",
+      "data_anuncio": "2026-12-21T17:59:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1417951,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417951"
+    },
+    {
+      "ticker": "VRTA11",
+      "nome_fundo": "Fator Verita FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-21T17:57:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1417948,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417948"
+    },
+    {
+      "ticker": "TRBL11",
+      "nome_fundo": "Tellus Rio Bravo Renda Logística FII",
+      "setor": "Logística",
+      "data_anuncio": "2026-12-21T17:40:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1417926,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417926"
+    },
+    {
+      "ticker": "BBGO11",
+      "nome_fundo": "BBGO11",
+      "setor": "FI-Agro",
+      "data_anuncio": "2026-12-21T17:29:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1417910,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417910"
+    },
+    {
+      "ticker": "WHGR11",
+      "nome_fundo": "Whg Real Estate FII FII",
+      "setor": "FOFs/Hedge Funds",
+      "data_anuncio": "2026-12-21T12:00:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1417268,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417268"
+    },
+    {
+      "ticker": "PORD11",
+      "nome_fundo": "Polo Crédito Imobiliário FII",
+      "setor": "Crédito Imobiliário",
+      "data_anuncio": "2026-12-21T11:18:00",
+      "data_referencia": "30/11/2026",
+      "fnet_id": 1417175,
+      "fnet_versao": 1,
+      "url_fnet": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1417175"
+    },
     {
       "ticker": "PMLL11",
       "nome_fundo": "Genial Malls FII",
