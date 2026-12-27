@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "26/12/2026 11:17",
+  "atualizado_em": "27/12/2026 11:27",
   "fonte": "CVM Dados Abertos (oferta_distribuicao.csv + oferta_resolucao_160.csv)",
   "janela_meses": 120,
   "ofertas": [
@@ -29778,7 +29778,7 @@
       "destinacao_recursos": "Preponderantemente a aquisição de empreendimentos imobiliários (nos termos descritos no Anexo ao regulamento), bem como, outros títulos e valores mobiliários, conforme definições e limites descritos no Anexo ao regulamento.",
       "fonte_csv": "res_160",
       "subscritores": {},
-      "_status_inferido": "registro 2025-12-19 + paga proventos ha 361d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2025-12-19 + paga proventos ha 362d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -48038,7 +48038,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2025-05-12 + paga proventos ha 393d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2025-05-12 + paga proventos ha 394d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -68746,7 +68746,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2024-03-08 + paga proventos ha 1002d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2024-03-08 + paga proventos ha 1003d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -86770,7 +86770,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2022-08-15 + paga proventos ha 1578d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2022-08-15 + paga proventos ha 1579d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -88505,7 +88505,7 @@
       "oferta_inicial": false,
       "fonte_csv": "400_476",
       "subscritores": {},
-      "_status_inferido": "registro 2021-06-07 + paga proventos ha 2005d (>=150); CSV CVM nao atualizou Data_Encerramento",
+      "_status_inferido": "registro 2021-06-07 + paga proventos ha 2006d (>=150); CSV CVM nao atualizou Data_Encerramento",
       "fnet_inicio": null,
       "fnet_encerramento": null
     },
@@ -137277,46 +137277,6 @@
           "n_investidores": 12,
           "qtd_cotas": 2000076.53,
           "valor_r": 200007653.0
-        }
-      },
-      "fnet_inicio": null,
-      "fnet_encerramento": null
-    },
-    {
-      "ticker": "BRL EDIFÍCIOS COMERCIAIS FUNDO",
-      "nome_fundo": "BRL EDIFÍCIOS COMERCIAIS FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-      "setor": "FII (não-curado)",
-      "cnpj_emissor": "18929353000136",
-      "numero_processo": "",
-      "numero_registro": "",
-      "tipo_oferta": "Primária",
-      "rito": "ICVM 476",
-      "modalidade": "Dispensada de Registro",
-      "lider": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-      "ofertante": "BRL EDIFÍCIOS COMERCIAIS FII",
-      "data_protocolo": "",
-      "data_registro": "",
-      "data_inicio": "2016-10-19",
-      "data_encerramento": "2018-11-16",
-      "ultimo_comunicado": "Comunicado de Encerramento",
-      "data_comunicado": "2023-01-16",
-      "status": "Encerrada",
-      "emissao": 2,
-      "serie": "Série Única",
-      "tipo_ativo": "COTAS DE FUNDOS DE INVESTIMENTO FECHADOS",
-      "tipo_fundo": "FII - Fundo de Investimento Imobiliário",
-      "preco_unitario": 273.27,
-      "quantidade_total": null,
-      "valor_total": 1675046.72,
-      "quantidade_lote_suplementar": null,
-      "valor_captado": 1675046.7227999999,
-      "oferta_inicial": false,
-      "fonte_csv": "400_476",
-      "subscritores": {
-        "Fundos de Investimento": {
-          "n_investidores": 2,
-          "qtd_cotas": 6129.64,
-          "valor_r": 1675046.7227999999
         }
       },
       "fnet_inicio": null,
