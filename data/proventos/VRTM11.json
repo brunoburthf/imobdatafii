@@ -1,6 +1,6 @@
 {
   "ticker": "VRTM11",
-  "ultima_atualizacao": "2026-12-01T12:50:09",
+  "ultima_atualizacao": "2027-01-01T07:59:20",
   "fonte": "statusinvest+fnet",
   "proventos": [
     {
@@ -222,6 +222,12 @@
     {
       "data_com": "2026-11-30",
       "data_pagamento": "2026-12-15",
+      "valor": 0.08,
+      "tipo": "Rendimento"
+    },
+    {
+      "data_com": "2026-12-30",
+      "data_pagamento": "2027-01-15",
       "valor": 0.08,
       "tipo": "Rendimento"
     }
